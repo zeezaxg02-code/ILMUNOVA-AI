@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IlmuNova AI v3.0 — 12+ Soalan Subjektif &amp; Flashcard (Aras C3–C5 Sahaja)</title>
+  <title>IlmuNova AI v3.2 — Kekal Bahasa Asal Nota (IPG &amp; IPT)</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -20,6 +20,13 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+  <!-- SariMD Core Document Converter Libraries (100% Client-Side Engine) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/turndown/7.2.0/turndown.min.js"></script>
 
   <script>
     tailwind.config = {
@@ -108,9 +115,9 @@
         <div>
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-base sm:text-lg tracking-tight text-white">Ilmu<span class="text-amber-400">Nova</span></span>
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35">V3.0 • PREMIUM</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35">V3.2 • MULTI-BAHASA</span>
           </div>
-          <p class="text-[11px] text-amber-200/70 hidden sm:block">Min. 12 Soalan Subjektif &amp; Flashcard Aras C3, C4, C5 Sahaja</p>
+          <p class="text-[11px] text-amber-200/70 hidden sm:block">Kekal Bahasa Asal Nota • SariMD • Peta Minda SVG • 12 Cara Belajar</p>
         </div>
       </div>
 
@@ -250,10 +257,10 @@
     <section id="empty-semester-state" class="hidden rounded-3xl bg-gradient-to-br from-nova-panel via-nova-card to-nova-panel border border-nova-border p-8 sm:p-14 text-center space-y-5 shadow-2xl">
       <div class="w-16 h-16 rounded-2xl bg-amber-500/15 border border-amber-500/35 flex items-center justify-center text-3xl mx-auto">🎓</div>
       <div class="space-y-2 max-w-lg mx-auto">
-        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-mono font-bold">ILMUNOVA V3.0 • SUBJEKTIF &amp; FLASHCARD 12+ (C3–C5)</span>
+        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-mono font-bold">ILMUNOVA V3.2 • KEKAL BAHASA ASAL NOTA</span>
         <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tiada Kursus Didaftarkan Lagi</h1>
         <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-          Kini <strong>semua soalan subjektif</strong> (terutamanya <strong>Kad Imbas / Flashcards</strong>) menjana <strong>sekurang-kurangnya 12 soalan pada aras C3, C4 dan C5 sahaja</strong> (C3: 4 • C4: 5 • C5: 3) dengan jawapan poin ringkas yang mudah diingat.
+          Kini dilengkapi <strong>SariMD Engine</strong> (tukar PDF, DOCX, XLSX, HTML, TXT → Markdown), <strong>Peta Minda Visual SVG Multi-Colour</strong> (tiada bertindih), <strong>Kekal Bahasa Asal Nota</strong>, serta <strong>12 Cara Belajar lengkap</strong>.
         </p>
       </div>
       <button onclick="openAddCourseModal()" class="px-6 py-3 rounded-2xl bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/25">
@@ -268,7 +275,7 @@
           <div class="lg:col-span-7 space-y-4">
             <div class="flex flex-wrap items-center gap-2">
               <span id="active-course-pill" class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[11px] font-mono font-bold">KURSUS AKTIF: —</span>
-              <span class="px-2.5 py-1 rounded-full bg-rose-500/15 border border-rose-500/30 text-amber-200 text-[11px] font-mono font-bold">🃏 12+ SUBJEKTIF (C3–C5)</span>
+              <span class="px-2.5 py-1 rounded-full bg-rose-500/15 border border-rose-500/30 text-amber-200 text-[11px] font-mono font-bold">🌐 KEKAL BAHASA ASAL</span>
             </div>
             <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               Bersedia untuk <span class="font-mono text-amber-400">peperiksaan</span> semester 2x lebih pantas 🚀
@@ -298,7 +305,7 @@
               </div>
             </div>
 
-            <div class="space-y-2.5">
+            <div class="space-y-3">
               <div class="flex flex-wrap items-center gap-2">
                 <label class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs cursor-pointer">
                   <span>📝 Muat Naik Fail Markdown (.md)</span>
@@ -308,6 +315,7 @@
                   ⚡ Tambah Contoh Bab (.md)
                 </button>
               </div>
+
               <div class="rounded-2xl bg-nova-bg border border-nova-border p-3.5 space-y-2">
                 <div class="flex items-center justify-between">
                   <span class="text-[11px] font-mono font-bold text-amber-300 uppercase">📂 Senarai Sumber Nota (<span id="md-source-count">0</span> Nota → <span id="md-chapter-count">0</span> Bab)</span>
@@ -317,6 +325,65 @@
                   </select>
                 </div>
                 <div id="md-sources-list" class="space-y-1.5 max-h-36 overflow-y-auto"></div>
+              </div>
+
+              <!-- PENJANA FAIL KE MARKDOWN (SARIMD ENGINE) -->
+              <div class="rounded-2xl bg-nova-bg/95 border border-amber-500/40 p-3.5 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-500/35 text-amber-300 font-mono text-[10px] font-extrabold">SARIMD ENGINE</span>
+                    <span class="text-xs font-bold text-white">Tukar Nota / Fail → Markdown (.md)</span>
+                  </div>
+                  <span class="text-[10px] font-mono text-emerald-300">Auto-masuk ke Senarai Sumber</span>
+                </div>
+
+                <div
+                  id="sarimd-dropzone"
+                  onclick="document.getElementById('sarimd-file-input').click()"
+                  class="rounded-xl border border-dashed border-nova-border hover:border-amber-400 bg-nova-card/60 hover:bg-nova-card transition p-4 text-center cursor-pointer"
+                >
+                  <input
+                    id="sarimd-file-input"
+                    type="file"
+                    multiple
+                    class="hidden"
+                    accept=".pdf,.docx,.xlsx,.xls,.csv,.html,.htm,.txt,.md,.markdown"
+                    onchange="handleSariMDFileSelect(event)"
+                  />
+                  <div class="text-xs font-bold text-slate-200">
+                    📥 Klik atau lepaskan fail <span class="text-amber-400">PDF, DOCX, XLSX, CSV, HTML, TXT</span> di sini
+                  </div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">
+                    Fail akan ditukar terus ke Markdown (.md) dan dimasukkan ke kotak pengumpulan bahan kuliah di atas.
+                  </div>
+                </div>
+
+                <div id="sarimd-progress-wrap" class="hidden rounded-xl bg-nova-card border border-amber-500/40 p-2.5 text-[11px] font-mono text-amber-300 flex items-center gap-2">
+                  <span class="w-3 h-3 border-2 border-amber-400/30 border-t-amber-400 rounded-full animate-spin inline-block"></span>
+                  <span id="sarimd-progress-status">Menjana Markdown...</span>
+                </div>
+
+                <div id="sarimd-output-box" class="hidden rounded-xl bg-nova-card border border-nova-border overflow-hidden">
+                  <div class="px-3 py-2 bg-nova-bg/50 border-b border-nova-border flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-1 bg-nova-bg p-0.5 rounded-lg border border-nova-border">
+                      <button onclick="setSariMDView('raw')" id="sarimd-tab-raw" class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500 text-slate-950">Markdown</button>
+                      <button onclick="setSariMDView('preview')" id="sarimd-tab-preview" class="px-2 py-0.5 rounded text-[11px] font-semibold text-slate-300 hover:text-white">Pratonton</button>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-[10px] font-mono text-slate-400">
+                      <span id="sarimd-stat-converter" class="px-1.5 py-0.5 rounded bg-nova-bg text-amber-400">—</span>
+                      <span id="sarimd-stat-tokens" class="px-1.5 py-0.5 rounded bg-nova-bg text-slate-300">0 token</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <button onclick="copySariMDOutput()" class="px-2 py-1 rounded-lg bg-nova-bg hover:bg-nova-border border border-nova-border text-[11px] font-semibold text-slate-200">📋 Salin</button>
+                      <button onclick="downloadSariMDFile()" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-[11px] font-bold">⬇ .md</button>
+                      <button onclick="addCurrentSariMDToCourse()" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-[11px] font-extrabold">＋ Masukkan ke Bahan</button>
+                    </div>
+                  </div>
+                  <div id="sarimd-panel-raw">
+                    <textarea id="sarimd-markdown-output" rows="5" spellcheck="false" class="w-full bg-nova-bg/80 p-3 font-mono text-xs text-slate-100 leading-relaxed focus:outline-none resize-y"></textarea>
+                  </div>
+                  <div id="sarimd-panel-preview" class="hidden p-3.5 bg-nova-bg/60 max-h-52 overflow-y-auto prose-nova text-xs"></div>
+                </div>
               </div>
 
               <div class="flex flex-wrap items-center justify-between gap-2">
@@ -352,7 +419,7 @@
               <div class="space-y-1.5 text-xs">
                 <div class="text-slate-200">Sasaran: <strong id="radar-grade-target" class="text-amber-400">A+ (90–100%)</strong></div>
                 <div class="text-slate-200">Langkah Selesai: <strong id="radar-steps-done" class="font-mono text-amber-300">0 / 12</strong></div>
-                <div class="text-slate-400 text-[11px]">Flashcard &amp; Subjektif: Min. 12 soalan (C3–C5).</div>
+                <div class="text-slate-400 text-[11px]">AI mengekalkan bahasa asal nota (English/Melayu/dll).</div>
               </div>
             </div>
             <div class="space-y-1.5 pt-2 border-t border-nova-border">
@@ -369,7 +436,7 @@
       <div class="space-y-3">
         <div class="flex flex-wrap items-center gap-2">
           <h2 class="text-lg font-extrabold text-white">Pelan Belajar 12-Langkah (Khusus Kursus Aktif)</h2>
-          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 font-mono text-[10px] font-extrabold">V3.0: MIN. 12 SOALAN SUBJEKTIF &amp; FLASHCARD (C3–C5)</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 font-mono text-[10px] font-extrabold">V3.2: SARIMD • PETA MINDA SVG • KEKAL BAHASA ASAL</span>
         </div>
         <div id="ten-steps-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
       </div>
@@ -395,7 +462,7 @@
       <div class="lg:col-span-4 rounded-3xl bg-nova-panel border border-nova-border p-6 text-center space-y-4">
         <div class="tutor-orb w-24 h-24 rounded-full mx-auto flex items-center justify-center"><span class="text-3xl">✨</span></div>
         <h2 class="text-lg font-extrabold text-white">Tutor AI Peribadi</h2>
-        <p class="text-xs text-amber-400 font-mono">● Formula KaTeX Aktif</p>
+        <p class="text-xs text-amber-400 font-mono">● Formula KaTeX &amp; Multi-Bahasa</p>
       </div>
       <div class="lg:col-span-8 rounded-3xl bg-nova-panel border border-nova-border flex flex-col h-[70vh] overflow-hidden">
         <div class="px-5 py-3.5 bg-nova-card border-b border-nova-border flex items-center justify-between">
@@ -412,15 +479,53 @@
 
     <!-- VIEW 3: PODCAST AI -->
     <section id="view-podcast" class="hidden max-w-4xl mx-auto">
-      <div class="rounded-3xl bg-nova-panel border border-nova-border p-6 space-y-5">
+      <div class="rounded-3xl bg-nova-panel border border-nova-border p-6 space-y-5 shadow-2xl">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h2 class="text-2xl font-extrabold text-white">🎙️ Podcast Topik AI (Aina &amp; Hakim)</h2>
-            <p class="text-xs text-slate-300">Suara natural seperti manusia menerangkan kepada pendengar.</p>
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 font-mono text-[10px] font-bold">AUDIO 2 HOS NATURAL • AINA (WANITA) &amp; HAKIM (LELAKI)</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1.5">🎙️ Podcast Topik AI (Aina &amp; Hakim)</h2>
+            <p class="text-xs text-slate-300">Perbincangan bermakna berasaskan isi penting nota kursus dengan intonasi manusia sebenar &amp; kekal bahasa asal nota.</p>
           </div>
-          <button onclick="generatePodcastEpisode()" id="btn-gen-podcast" class="px-5 py-3 rounded-2xl bg-amber-500 text-slate-950 font-extrabold text-sm">🎧 Jana Episod Podcast</button>
+          <button onclick="generatePodcastEpisode()" id="btn-gen-podcast" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500 to-yellow-400 hover:brightness-110 text-slate-950 font-extrabold text-sm flex items-center gap-2 shrink-0 transition shadow-lg shadow-amber-500/20">
+            <span id="pod-spinner" class="hidden w-4 h-4 border-2 border-slate-950/30 border-t-slate-950 rounded-full animate-spin"></span>
+            <span>🎧 Jana Skrip &amp; Audio Podcast</span>
+          </button>
         </div>
-        <div id="podcast-script-content" class="text-sm text-slate-200 space-y-2.5"></div>
+
+        <!-- Bar Visual Peratusan Janaan Audio -->
+        <div id="podcast-progress-wrap" class="hidden rounded-2xl bg-nova-bg border border-amber-500/40 p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs font-mono">
+            <span id="podcast-progress-status" class="text-amber-300 flex items-center gap-2 font-semibold">
+              <span class="w-3.5 h-3.5 border-2 border-amber-400/30 border-t-amber-400 rounded-full animate-spin inline-block"></span>
+              Memulakan janaan podcast...
+            </span>
+            <span id="podcast-progress-pct" class="text-amber-200 font-extrabold">0%</span>
+          </div>
+          <div class="w-full h-2.5 bg-nova-card rounded-full overflow-hidden border border-nova-border">
+            <div id="podcast-progress-bar" class="h-full bg-gradient-to-r from-amber-500 via-yellow-400 to-rose-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Pemain Audio Podcast -->
+        <div id="podcast-player-box" class="hidden rounded-2xl bg-nova-bg border border-amber-400/50 p-5 space-y-3 shadow-lg">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-[10px] font-mono text-emerald-400 font-bold uppercase">● Audio Sedia Dimainkan (2 Hos Natural)</div>
+              <h3 id="podcast-ep-title" class="text-base font-extrabold text-white">Episod Ulang Kaji</h3>
+            </div>
+            <a id="podcast-download-link" download="ilmunova-podcast.wav" class="hidden px-3 py-1.5 rounded-xl bg-nova-card hover:bg-nova-border border border-amber-500/40 text-amber-300 text-xs font-bold transition">⬇ Muat Turun Audio (.wav)</a>
+          </div>
+          <audio id="podcast-audio-el" controls class="w-full rounded-xl"></audio>
+          <div id="podcast-fallback-controls" class="hidden flex flex-wrap items-center gap-2 pt-1">
+            <button onclick="playPodcastBrowserSpeech()" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs">▶ Mainkan Perbincangan (Suara Pelayar)</button>
+            <button onclick="window.speechSynthesis && window.speechSynthesis.cancel()" class="px-4 py-2 rounded-xl bg-nova-card border border-nova-border text-slate-200 font-bold text-xs">⏹ Henti</button>
+          </div>
+        </div>
+
+        <!-- Skrip Perbincangan -->
+        <div id="podcast-script-content" class="text-sm text-slate-200 space-y-2.5">
+          <p class="text-slate-400 italic">Klik <strong>"🎧 Jana Skrip &amp; Audio Podcast"</strong> untuk menukar isi penting nota kursus anda menjadi perbincangan audio antara <strong>Aina</strong> (wanita) dan <strong>Hakim</strong> (lelaki).</p>
+        </div>
       </div>
     </section>
 
@@ -436,7 +541,7 @@
     </section>
   </main>
 
-  <!-- FOOTER PREMIUM: NAMA APPS, TRADEMARK, HAKCIPTA & KREDIT (DI TENGAH) -->
+  <!-- FOOTER PREMIUM -->
   <footer class="mt-auto py-8 px-4 flex items-center justify-center">
     <div class="inline-flex flex-col items-center justify-center gap-1.5 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-[#2A0D16] via-[#3A111D] to-[#2A0D16] border border-amber-400/50 shadow-[0_0_25px_rgba(245,158,11,0.18)] ring-1 ring-amber-300/20 text-center">
       <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
@@ -456,11 +561,17 @@
 
   <!-- APPLICATION JAVASCRIPT ENGINE -->
   <script>
-    const STORAGE_KEY = 'ilmunova_ipg_ipt_courses_v3_0';
-    const LEGACY_STORAGE_KEYS = ['ilmunova_ipg_ipt_courses_v2_9', 'ilmunova_ipg_ipt_courses_v2_8', 'ilmunova_ipg_ipt_courses_v2_7', 'ilmunova_ipg_ipt_courses_v2_6', 'ilmunova_ipg_ipt_courses_v2_5'];
+    const STORAGE_KEY = 'ilmunova_ipg_ipt_courses_v3_2';
+    const LEGACY_STORAGE_KEYS = ['ilmunova_ipg_ipt_courses_v3_0', 'ilmunova_ipg_ipt_courses_v2_9'];
     const NICKNAME_KEY = 'ilmunova_student_nickname_v1';
 
-    // BANK DALIL TETAP & SAHIH (26 ITEM)
+    // PERATURAN KEKAL BAHASA ASAL NOTA
+    const PRESERVE_LANG_RULE = `PERATURAN BAHASA WAJIB (CRITICAL LANGUAGE PRESERVATION):
+- SENTIASA kesan bahasa asal nota sumber pengguna (contoh: Bahasa Inggeris, Bahasa Melayu, Arab, dll.).
+- JIKA nota sumber dalam **Bahasa Inggeris**, maka KESELURUHAN output (tajuk, huraian, soalan, pilihan jawapan, penjelasan, kad imbas, peta minda, podcast & respons tutor) **WAJIB dalam Bahasa Inggeris**. DILARANG menterjemah ke Bahasa Melayu!
+- JIKA nota sumber dalam **Bahasa Melayu**, maka output WAJIB dalam **Bahasa Melayu**.
+- Begitu juga untuk bahasa-bahasa lain: sentiasa kekalkan 100% bahasa asal nota sumber.`;
+
     const QURAN_BANK = [
       { id: 'Q1',  tema: 'Ketenangan & Harapan', arab: 'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا', terjemahan: 'Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan itu ada kemudahan.', sumber: 'Surah Al-Insyirah (94): 5–6' },
       { id: 'Q2',  tema: 'Ketenangan Hati', arab: 'أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ', terjemahan: 'Ketahuilah, dengan mengingati Allah hati menjadi tenang.', sumber: 'Surah Ar-Ra’d (13): 28' },
@@ -501,7 +612,7 @@
 
     const TEN_STEPS = [
       { id: 'guided',     num: '01', icon: '📖', title: 'Pelajaran Berpandu',             desc: '1 Nota = 1 Bab lengkap (isi penuh diekstrak)' },
-      { id: 'mindmap',    num: '02', icon: '🧠', title: 'Bina Peta Minda',                desc: '1 Tajuk = 1 Peta Minda kreatif & tersusun' },
+      { id: 'mindmap',    num: '02', icon: '🧠', title: 'Bina Peta Minda',                desc: 'Visual SVG multi-colour (tiada bertindih)' },
       { id: 'podcast',    num: '03', icon: '🎙️', title: 'Podcast Topik',                  desc: 'Audio natural 2 hos AI seperti manusia' },
       { id: 'flashcards', num: '04', icon: '🃏', title: 'Kad Imbas',                      desc: 'Min. 12 kad subjektif C3–C5 (jawapan poin)' },
       { id: 'quiz',       num: '05', icon: '📝', title: 'Kuiz',                           desc: '20 soalan objektif C3–C5 (Majoriti C4)' },
@@ -524,13 +635,13 @@ Pendidikan di Malaysia adalah suatu usaha berterusan ke arah lebih memperkembang
 - Bersedia menjunjung aspirasi negara serta menyanjung warisan kebudayaan negara.
 - Menjamin perkembangan individu dan memelihara suatu masyarakat yang bersatu padu, demokratik, progresif dan berdisiplin.`;
 
-    const SAMPLE_CHAPTER_2 = `# Statistik Pendidikan & Analisis SPSS
+    const SAMPLE_CHAPTER_2 = `# Statistical Analysis & SPSS Guide
 
-## 1. Sisihan Piawai & Ujian-t
+## 1. Standard Deviation & One-Sample t-Test
 $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\frac{\\bar{x} - \\mu_0}{s / \\sqrt{n}}$$
 
-## 2. Interpretasi Nilai $p$ dalam SPSS
-- Jika $p < 0.05$, tolak hipotesis nol ($H_0$) — terdapat perbezaan yang signifikan secara statistik.`;
+## 2. Interpreting p-value in SPSS
+- If $p < 0.05$, reject the null hypothesis ($H_0$) — there is a statistically significant difference.`;
 
     const state = {
       activeView: 'examprep',
@@ -593,7 +704,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
 
     function saveCoursesToStorage() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ version: 3.0, activeCourseId: state.activeCourseId, xp: state.xp, courses: state.courses }));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ version: 3.2, activeCourseId: state.activeCourseId, xp: state.xp, courses: state.courses }));
         localStorage.setItem(NICKNAME_KEY, state.studentNickname || '');
       } catch (_) {}
     }
@@ -658,7 +769,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const st = TEN_STEPS.find(s => s.id === state.activeStepId) || TEN_STEPS[0];
       document.getElementById('ws-step-badge').textContent = `LANGKAH ${st.num}`;
       document.getElementById('ws-step-title').textContent = `${st.icon} ${st.title} (${c.code})`;
-      document.getElementById('ws-btn-label').textContent = st.id === 'examtips' ? '🔄 Jana tip baharu' : st.id === 'guided' ? '⚡ Ekstrak Semua Bab (1 Nota = 1 Bab)' : st.id === 'quiz' ? '⚡ Jana 20 Soalan (C3–C5)' : st.id === 'flashcards' ? '⚡ Jana 12+ Kad (C3–C5)' : '⚡ Jana / Segarkan';
+      document.getElementById('ws-btn-label').textContent = st.id === 'examtips' ? '🔄 Jana tip baharu' : st.id === 'guided' ? '⚡ Ekstrak Semua Bab (1 Nota = 1 Bab)' : st.id === 'mindmap' ? '🎨 Jana Visual Peta Minda' : st.id === 'quiz' ? '⚡ Jana 20 Soalan (C3–C5)' : st.id === 'flashcards' ? '⚡ Jana 12+ Kad (C3–C5)' : '⚡ Jana / Segarkan';
       if (c.stepCache?.[state.activeStepId]) renderCachedStep(state.activeStepId);
       else document.getElementById('ws-body').innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"${document.getElementById('ws-btn-label').textContent}"</strong> untuk menjana bahan bagi <strong>${escapeHtml(st.title)}</strong>.</div>`;
       renderSemesterCoursesBar(); renderTenStepsGrid(); updateMasteryUI();
@@ -735,8 +846,8 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       box.textContent = '❌ Semua model gagal. Sila semak Kunci API.';
     }
     async function callGemini(parts, { systemInstruction = '', jsonSchema = null } = {}) {
-      const payload = { contents: [{ role: 'user', parts }] };
-      if (systemInstruction) payload.systemInstruction = { parts: [{ text: systemInstruction }] };
+      const combinedSys = [PRESERVE_LANG_RULE, systemInstruction].filter(Boolean).join('\n\n');
+      const payload = { contents: [{ role: 'user', parts }], systemInstruction: { parts: [{ text: combinedSys }] } };
       if (jsonSchema) payload.generationConfig = { responseMimeType: 'application/json', responseSchema: jsonSchema };
       const model = aiConfig.engine === 'gemini_auto' && !aiConfig.apiKey ? 'gemini-3-flash-preview' : (aiConfig.model || 'gemini-3.5-flash-lite');
       const txt = await sendRawGeminiRequest(model, aiConfig.apiKey || '', payload);
@@ -806,7 +917,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const c = getActiveCourse(); if (!c) return;
       const nextNum = c.mdSources.length + 1;
       const content = nextNum === 1 ? SAMPLE_CHAPTER_1 : SAMPLE_CHAPTER_2;
-      const name = nextNum === 1 ? 'Bab_1_Falsafah_Pendidikan.md' : `Bab_${nextNum}_Statistik_SPSS.md`;
+      const name = nextNum === 1 ? 'Bab_1_Falsafah_Pendidikan.md' : `Chapter_${nextNum}_Statistics_SPSS.md`;
       c.mdSources.push({ id: 'md_' + Date.now() + '_' + nextNum, fileName: name, heading: extractMarkdownHeading(content, name), content });
       saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount();
       showToast(`Contoh Nota Bab ${nextNum} dimuatkan!`, 'success');
@@ -818,8 +929,157 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     }
     function getMaterialContext() {
       const c = getActiveCourse(); const src = c ? (c.mdSources || []) : [];
-      if (!src.length) return `Kursus: ${c ? c.subjectTitle : 'IPG/IPT'}`;
-      return `Kursus: ${c.subjectTitle}\n\n` + src.map((s, i) => `=== BAB ${i + 1}: ${s.heading || s.fileName} ===\n${s.content}`).join('\n\n');
+      if (!src.length) return `Course: ${c ? c.subjectTitle : 'IPG/IPT'}`;
+      return `Course: ${c.subjectTitle}\n\n` + src.map((s, i) => `=== CHAPTER ${i + 1}: ${s.heading || s.fileName} ===\n${s.content}`).join('\n\n');
+    }
+
+    // SARIMD ENGINE (PDF, DOCX, XLSX, CSV, HTML, TXT -> MARKDOWN .MD)
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+    const sariTurndown = window.TurndownService ? new TurndownService({ headingStyle: 'atx', hr: '---', bulletListMarker: '-', codeBlockStyle: 'fenced' }) : null;
+    const sariMDState = { results: [], activeIdx: 0, viewMode: 'raw' };
+
+    class SariMDEngine {
+      async convertBuffer(filename, buffer) {
+        const ext = filename.toLowerCase().split('.').pop();
+        if (ext === 'pdf' && window.pdfjsLib) {
+          const pdf = await pdfjsLib.getDocument({ data: buffer.slice(0) }).promise;
+          const out = [];
+          for (let p = 1; p <= pdf.numPages; p++) {
+            const page = await pdf.getPage(p);
+            const tc = await page.getTextContent();
+            const txt = tc.items.map(i => i.str).join(' ').replace(/\s+/g, ' ').trim();
+            if (txt) out.push(`## Halaman ${p}\n\n${txt}`);
+          }
+          return { converterName: 'PdfConverter', markdown: `# ${filename}\n\n` + out.join('\n\n---\n\n') };
+        }
+        if (ext === 'docx' && window.mammoth) {
+          const r = await mammoth.convertToHtml({ arrayBuffer: buffer.slice(0) });
+          return { converterName: 'DocxConverter', markdown: sariTurndown ? sariTurndown.turndown(r.value || '') : (r.value || '') };
+        }
+        if ((ext === 'xlsx' || ext === 'xls') && window.XLSX) {
+          const wb = XLSX.read(buffer, { type: 'array' });
+          const sections = [`# ${filename}`];
+          wb.SheetNames.forEach(sheetName => {
+            const rows = XLSX.utils.sheet_to_json(wb.Sheets[sheetName], { header: 1, defval: '' }).filter(r => r.some(c => String(c).trim() !== ''));
+            if (!rows.length) return;
+            const colCount = Math.max(...rows.map(r => r.length), 1);
+            const norm = rows.map(r => { const row = r.map(c => String(c ?? '').replace(/\|/g, '\\|').trim()); while (row.length < colCount) row.push(''); return row; });
+            sections.push(`## ${sheetName}\n\n| ${norm[0].join(' | ')} |\n| ${norm[0].map(() => '---').join(' | ')} |\n${norm.slice(1).map(r => `| ${r.join(' | ')} |`).join('\n')}`);
+          });
+          return { converterName: 'XlsxConverter', markdown: sections.join('\n\n') };
+        }
+        if (ext === 'html' || ext === 'htm') {
+          const raw = new TextDecoder('utf-8').decode(buffer);
+          return { converterName: 'HtmlConverter', markdown: sariTurndown ? sariTurndown.turndown(raw) : raw };
+        }
+        return { converterName: 'PlainTextConverter', markdown: new TextDecoder('utf-8').decode(buffer) };
+      }
+    }
+    const sariMDEngine = new SariMDEngine();
+
+    async function handleSariMDFileSelect(e) {
+      const files = Array.from(e.target.files || []);
+      e.target.value = '';
+      if (files.length) await runSariMDConversion(files);
+    }
+
+    async function runSariMDConversion(files) {
+      const c = getActiveCourse();
+      if (!c) return showToast('Sila tambah atau pilih kursus dahulu.', 'error');
+      const progWrap = document.getElementById('sarimd-progress-wrap');
+      const progStatus = document.getElementById('sarimd-progress-status');
+      progWrap.classList.remove('hidden');
+      sariMDState.results = [];
+
+      for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+        progStatus.textContent = `Menukar (${i + 1}/${files.length}): ${file.name}...`;
+        try {
+          const { converterName, markdown } = await sariMDEngine.convertBuffer(file.name, await file.arrayBuffer());
+          const cleanMd = String(markdown || '').trim();
+          const mdFilename = file.name.replace(/\.[^/.]+$/, '') + '.md';
+          sariMDState.results.push({ filename: file.name, mdFilename, converterName, markdown: cleanMd, tokens: Math.ceil(cleanMd.length / 4) });
+          c.mdSources.push({
+            id: 'md_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+            fileName: mdFilename,
+            heading: extractMarkdownHeading(cleanMd, mdFilename),
+            content: cleanMd
+          });
+        } catch (err) {
+          showToast(`Gagal menukar "${file.name}": ${err.message}`, 'error');
+        }
+      }
+
+      progWrap.classList.add('hidden');
+      if (sariMDState.results.length) {
+        sariMDState.activeIdx = sariMDState.results.length - 1;
+        renderSariMDOutput();
+        saveCoursesToStorage();
+        renderMarkdownSourcesList();
+        updateMaterialCount();
+        showToast(`${sariMDState.results.length} fail ditukar ke Markdown & terus masuk ke Bahan Kuliah!`, 'success');
+      }
+    }
+
+    function renderSariMDOutput() {
+      const box = document.getElementById('sarimd-output-box');
+      if (!sariMDState.results.length) return box.classList.add('hidden');
+      box.classList.remove('hidden');
+      const active = sariMDState.results[sariMDState.activeIdx];
+      document.getElementById('sarimd-markdown-output').value = active.markdown;
+      document.getElementById('sarimd-stat-converter').textContent = active.converterName;
+      document.getElementById('sarimd-stat-tokens').textContent = `~${active.tokens.toLocaleString()} token`;
+      if (sariMDState.viewMode === 'preview') {
+        const prev = document.getElementById('sarimd-panel-preview');
+        prev.innerHTML = marked.parse(active.markdown || '');
+        renderMathInElementSafe(prev);
+      }
+    }
+
+    function setSariMDView(mode) {
+      sariMDState.viewMode = mode;
+      const isRaw = mode === 'raw';
+      document.getElementById('sarimd-panel-raw').classList.toggle('hidden', !isRaw);
+      document.getElementById('sarimd-panel-preview').classList.toggle('hidden', isRaw);
+      document.getElementById('sarimd-tab-raw').className = isRaw
+        ? 'px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500 text-slate-950'
+        : 'px-2 py-0.5 rounded text-[11px] font-semibold text-slate-300 hover:text-white';
+      document.getElementById('sarimd-tab-preview').className = !isRaw
+        ? 'px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500 text-slate-950'
+        : 'px-2 py-0.5 rounded text-[11px] font-semibold text-slate-300 hover:text-white';
+      if (!isRaw) {
+        const prev = document.getElementById('sarimd-panel-preview');
+        prev.innerHTML = marked.parse(document.getElementById('sarimd-markdown-output').value || '');
+        renderMathInElementSafe(prev);
+      }
+    }
+
+    function copySariMDOutput() {
+      const text = document.getElementById('sarimd-markdown-output').value;
+      if (!text) return;
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('Markdown disalin ke papan keratan!', 'success');
+    }
+
+    function downloadSariMDFile() {
+      const active = sariMDState.results[sariMDState.activeIdx];
+      if (!active) return;
+      const blob = new Blob([document.getElementById('sarimd-markdown-output').value], { type: 'text/markdown;charset=utf-8' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = active.mdFilename; a.click();
+    }
+
+    function addCurrentSariMDToCourse() {
+      const c = getActiveCourse();
+      const active = sariMDState.results[sariMDState.activeIdx];
+      if (!c) return;
+      const editedMd = document.getElementById('sarimd-markdown-output').value.trim();
+      if (!editedMd) return;
+      const mdName = active ? active.mdFilename : `Nota_SariMD_${Date.now()}.md`;
+      c.mdSources.push({ id: 'md_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), fileName: mdName, heading: extractMarkdownHeading(editedMd, mdName), content: editedMd });
+      saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount();
+      showToast(`"${mdName}" dimasukkan ke Senarai Bahan Kuliah!`, 'success');
     }
 
     // 12-STEP GRID
@@ -846,7 +1106,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const c = getActiveCourse(); if (!c) return;
       const sp = document.getElementById('plan-spinner'); sp.classList.remove('hidden');
       try {
-        const res = await callGemini([{ text: `Senaraikan 5 topik utama bagi kursus ${c.subjectTitle}:\n\n${getMaterialContext().slice(0, 9000)}` }], {
+        const res = await callGemini([{ text: `List 5 main topics for the course ${c.subjectTitle} in the SAME language as the notes:\n\n${getMaterialContext().slice(0, 9000)}` }], {
           jsonSchema: { type: 'OBJECT', properties: { topics: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['topics'] }
         });
         c.topics = res.topics || []; saveCoursesToStorage();
@@ -861,7 +1121,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const st = TEN_STEPS.find(s => s.id === stepId) || TEN_STEPS[0];
       document.getElementById('ws-step-badge').textContent = `LANGKAH ${st.num}`;
       document.getElementById('ws-step-title').textContent = `${st.icon} ${st.title} (${c ? c.code : ''})`;
-      document.getElementById('ws-btn-label').textContent = st.id === 'examtips' ? '🔄 Jana tip baharu' : st.id === 'guided' ? '⚡ Ekstrak Semua Bab (1 Nota = 1 Bab)' : st.id === 'quiz' ? '⚡ Jana 20 Soalan (C3–C5)' : st.id === 'flashcards' ? '⚡ Jana 12+ Kad (C3–C5)' : '⚡ Jana / Segarkan';
+      document.getElementById('ws-btn-label').textContent = st.id === 'examtips' ? '🔄 Jana tip baharu' : st.id === 'guided' ? '⚡ Ekstrak Semua Bab (1 Nota = 1 Bab)' : st.id === 'mindmap' ? '🎨 Jana Visual Peta Minda' : st.id === 'quiz' ? '⚡ Jana 20 Soalan (C3–C5)' : st.id === 'flashcards' ? '⚡ Jana 12+ Kad (C3–C5)' : '⚡ Jana / Segarkan';
       renderTenStepsGrid();
       if (c?.stepCache?.[stepId] && !autoGen) renderCachedStep(stepId);
       else runActiveStepGenerator(false);
@@ -873,7 +1133,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const body = document.getElementById('ws-body');
       const chapters = [];
       if (!sources.length) {
-        body.innerHTML = `<div class="p-6 text-center space-y-3 text-slate-300 text-sm"><div class="text-3xl">📂</div><p>Belum ada nota dimuat naik. Klik <strong>"⚡ Tambah Contoh Bab (.md)"</strong> atau muat naik fail <code>.md</code>.</p></div>`;
+        body.innerHTML = `<div class="p-6 text-center space-y-3 text-slate-300 text-sm"><div class="text-3xl">📂</div><p>Belum ada nota dimuat naik. Klik <strong>"⚡ Tambah Contoh Bab (.md)"</strong> atau guna <strong>SariMD Engine</strong>.</p></div>`;
         return null;
       }
       for (let i = 0; i < sources.length; i++) {
@@ -881,7 +1141,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
         const babTitle = src.heading || src.fileName.replace(/\.(md|markdown)$/i, '');
         body.innerHTML = `<div class="py-12 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Mengekstrak isi penuh <strong>Bab ${babNum} / ${sources.length}</strong>...</p></div>`;
         try {
-          const md = await callGemini([{ text: `Susun nota berikut menjadi **BAB ${babNum}: ${babTitle}** yang LENGKAP (jangan terlalu ringkas). Kekalkan semua fakta, definisi, jadual & formula LaTeX ($...$/$$...$$):\n\n${src.content}` }]);
+          const md = await callGemini([{ text: `Organize the following note into a COMPLETE **Chapter ${babNum}: ${babTitle}** (do NOT over-summarize). Preserve ALL facts, definitions, tables, and LaTeX formulas ($...$/$$...$$) in the EXACT SAME LANGUAGE as the note:\n\n${src.content}` }]);
           chapters.push({ index: babNum, title: babTitle, fileName: src.fileName, contentMd: md, isRawFallback: false });
         } catch (_) {
           chapters.push({ index: babNum, title: babTitle, fileName: src.fileName, contentMd: src.content, isRawFallback: true });
@@ -911,6 +1171,153 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     }
     function selectGuidedChapter(idx) { state.activeChapterIdx = idx; const c = getActiveCourse(); if (c?.stepCache?.guided) renderGuidedChaptersWorkspace(c.stepCache.guided); }
 
+    // LANGKAH 02: VISUAL PETA MINDA SVG (MULTI-COLOUR, TIADA BERTINDIH)
+    function wrapSvgTextMM(str, maxLen = 22) {
+      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+      const lines = []; let cur = '';
+      for (const w of words) {
+        if ((cur + ' ' + w).trim().length > maxLen) {
+          if (cur) lines.push(cur);
+          cur = w;
+        } else {
+          cur = (cur + ' ' + w).trim();
+        }
+      }
+      if (cur) lines.push(cur);
+      return lines.slice(0, 3);
+    }
+
+    function buildCreativeMindMapSVG(mm) {
+      const palette = [
+        { bg: '#2B1422', border: '#F472B6', head: '#9D174D', text: '#FDF2F8' },
+        { bg: '#132030', border: '#38BDF8', head: '#075985', text: '#E0F2FE' },
+        { bg: '#14261E', border: '#34D399', head: '#065F46', text: '#ECFDF5' },
+        { bg: '#2B1F10', border: '#FBBF24', head: '#92400E', text: '#FFFBEB' },
+        { bg: '#221533', border: '#C084FC', head: '#6B21A8', text: '#FAF5FF' },
+        { bg: '#2E1612', border: '#FB923C', head: '#9A3412', text: '#FFF7ED' }
+      ];
+      const branches = Array.isArray(mm.branches) ? mm.branches.slice(0, 6) : [];
+      const count = Math.max(branches.length, 1);
+      const cols = count <= 2 ? count : count <= 4 ? 2 : 3;
+      const rows = Math.ceil(count / cols);
+      const cardW = 300;
+      const gapX = 36;
+      const gapY = 36;
+      const padX = 40;
+      const headerH = 110;
+
+      // Kira ketinggian dinamik bagi setiap kad supaya teks tidak bertindih
+      const cardMetrics = branches.map(br => {
+        const items = Array.isArray(br.items) ? br.items.slice(0, 4) : [];
+        const wrappedItems = items.map(it => wrapSvgTextMM(it, 34));
+        const bodyH = wrappedItems.reduce((sum, lines) => sum + lines.length * 16 + 10, 18);
+        return { br, wrappedItems, h: Math.max(115, 42 + bodyH) };
+      });
+
+      const rowHeights = [];
+      for (let r = 0; r < rows; r++) {
+        let maxH = 115;
+        for (let c = 0; c < cols; c++) {
+          const idx = r * cols + c;
+          if (cardMetrics[idx]) maxH = Math.max(maxH, cardMetrics[idx].h);
+        }
+        rowHeights.push(maxH);
+      }
+
+      const W = padX * 2 + cols * cardW + (cols - 1) * gapX;
+      const H = headerH + 40 + rowHeights.reduce((a, b) => a + b, 0) + (rows - 1) * gapY + 50;
+      const rootX = W / 2;
+      const rootY = 58;
+
+      let linesSvg = '';
+      let nodesSvg = '';
+
+      // Lukis tajuk utama
+      const titleLines = wrapSvgTextMM(mm.topicTitle || 'Peta Minda', 46);
+      const rootW = Math.min(W - 80, 560);
+      nodesSvg += `<rect x="${rootX - rootW / 2}" y="18" width="${rootW}" height="74" rx="22" fill="#881337" stroke="#FCD34D" stroke-width="3" />`;
+      titleLines.forEach((ln, li) => {
+        const ty = 18 + 30 + (li - (titleLines.length - 1) / 2) * 18 + 6;
+        nodesSvg += `<text x="${rootX}" y="${ty}" text-anchor="middle" fill="#FEF3C7" font-size="14" font-weight="800">${escapeHtml(ln)}</text>`;
+      });
+
+      // Lukis cabang secara grid dinamik (0% pertindihan)
+      let curY = headerH + 26;
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const idx = r * cols + c;
+          const m = cardMetrics[idx];
+          if (!m) continue;
+          const p = palette[idx % palette.length];
+          const x = padX + c * (cardW + gapX);
+          const y = curY;
+          const cx = x + cardW / 2;
+
+          linesSvg += `<path d="M ${rootX} 92 C ${rootX} ${(92 + y) / 2}, ${cx} ${(92 + y) / 2}, ${cx} ${y}" fill="none" stroke="${p.border}" stroke-width="2.5" stroke-opacity="0.85" />`;
+
+          nodesSvg += `<rect x="${x}" y="${y}" width="${cardW}" height="${m.h}" rx="18" fill="${p.bg}" stroke="${p.border}" stroke-width="2" />`;
+          nodesSvg += `<path d="M ${x + 18} ${y} H ${x + cardW - 18} Q ${x + cardW} ${y} ${x + cardW} ${y + 18} V ${y + 38} H ${x} V ${y + 18} Q ${x} ${y} ${x + 18} ${y} Z" fill="${p.head}" />`;
+          nodesSvg += `<text x="${cx}" y="${y + 24}" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">${escapeHtml((m.br.label || '').slice(0, 32))}</text>`;
+
+          let iy = y + 60;
+          m.wrappedItems.forEach(lines => {
+            lines.forEach((ln, li) => {
+              nodesSvg += `<text x="${x + 16}" y="${iy}" fill="${p.text}" font-size="11.2">${li === 0 ? '• ' : '  '}${escapeHtml(ln)}</text>`;
+              iy += 16;
+            });
+            iy += 6;
+          });
+        }
+        curY += rowHeights[r] + gapY;
+      }
+
+      nodesSvg += `<text x="${W - 18}" y="${H - 14}" text-anchor="end" fill="#FCD34D" fill-opacity="0.65" font-size="10" font-family="monospace" font-weight="700">KELAS AI-WSWS IPGKKB</text>`;
+
+      return `<svg viewBox="0 0 ${W} ${H}" class="w-full h-auto rounded-2xl bg-[#0D0307] border border-nova-border shadow-xl">${linesSvg}${nodesSvg}</svg>`;
+    }
+
+    function copyMindMapJsonPrompt(idx) {
+      const c = getActiveCourse();
+      const mm = c?.stepCache?.mindmap?.mindmaps?.[idx];
+      if (!mm) return;
+      const promptObj = {
+        instruction: 'Generate a professional colorful educational infographic mind map with NO overlapping boxes or text.',
+        topic: mm.topicTitle,
+        layout_structure: mm.layoutType || 'Multi-Colour Academic Hierarchy',
+        content_to_include: (mm.branches || []).map(b => `${b.label}: ${(b.items || []).join('; ')}`).join(' | '),
+        aesthetics: "Clean academic design, multi-colour gradients, dark premium background, watermark 'KELAS AI-WSWS IPGKKB' at bottom right corner, 8k resolution --ar 16:9"
+      };
+      const ta = document.createElement('textarea');
+      ta.value = JSON.stringify(promptObj, null, 2);
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('Prompt JSON MindMap AI Pro disalin!', 'success');
+    }
+
+    function renderMindMapsWorkspace(data) {
+      const body = document.getElementById('ws-body');
+      const maps = (data && Array.isArray(data.mindmaps)) ? data.mindmaps : [];
+      if (!maps.length) {
+        body.innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"🎨 Jana Visual Peta Minda"</strong> untuk melukis peta minda visual (1 Nota = 1 Peta Minda).</div>`;
+        return;
+      }
+      body.innerHTML = `
+        <div class="space-y-6">
+          ${maps.map((mm, idx) => `
+            <div class="rounded-3xl bg-nova-bg border border-nova-border p-4 sm:p-5 space-y-3 shadow-xl">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 font-mono text-[10px] font-bold">PETA MINDA ${idx + 1}</span>
+                  <h4 class="text-base sm:text-lg font-extrabold text-white mt-1">${escapeHtml(mm.topicTitle)}</h4>
+                </div>
+                <button onclick="copyMindMapJsonPrompt(${idx})" class="px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-200 text-xs font-bold">📋 Salin Prompt JSON</button>
+              </div>
+              <div class="overflow-x-auto">${buildCreativeMindMapSVG(mm)}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
     async function runActiveStepGenerator(forceRegen = false) {
       const c = getActiveCourse(); if (!c) return;
       const stepId = state.activeStepId;
@@ -929,29 +1336,37 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
           return;
         }
 
+        if (stepId === 'mindmap') {
+          body.innerHTML = `<div class="py-14 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Melukis Visual Peta Minda Multi-Colour (tiada bertindih)...</p></div>`;
+          const sources = c.mdSources || [];
+          const mmPrompt = `Based on the authoritative content from the course notes below, create visual mind map data (1 Note/Chapter = 1 Mind Map) in the EXACT SAME LANGUAGE as the notes. Each mind map must have 4 to 6 branches, and each branch must have 2 to 4 concise bullet points.\n\n${getMaterialContext()}`;
+          const mmSchema = {
+            type: 'OBJECT',
+            properties: {
+              mindmaps: {
+                type: 'ARRAY',
+                items: {
+                  type: 'OBJECT',
+                  properties: {
+                    topicTitle: { type: 'STRING' },
+                    layoutType: { type: 'STRING' },
+                    branches: { type: 'ARRAY', items: { type: 'OBJECT', properties: { label: { type: 'STRING' }, items: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['label', 'items'] } }
+                  },
+                  required: ['topicTitle', 'branches']
+                }
+              }
+            },
+            required: ['mindmaps']
+          };
+          const res = await callGemini([{ text: mmPrompt }], { jsonSchema: mmSchema });
+          c.stepCache.mindmap = { mindmaps: res.mindmaps || [] };
+          saveCoursesToStorage(); renderCachedStep('mindmap'); markStepDone('mindmap');
+          return;
+        }
+
         if (stepId === 'flashcards') {
-          body.innerHTML = `<div class="py-14 text-center space-y-3">
-            <div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div>
-            <p class="text-sm font-bold text-amber-300">Membina 12 Kad Imbas (Flashcards) Subjektif aras C3, C4 &amp; C5...</p>
-            <p class="text-xs text-slate-400">Taburan: 4 kad C3 • 5 kad C4 • 3 kad C5 • Jawapan poin ringkas &amp; mudah diingat.</p>
-          </div>`;
-
-          const fcPrompt = `Anda ialah Pakar Penggubal Item Subjektif KBAT IPG/IPT.
-TUGAS: Bina TEPAT 12 KAD IMBAS (Flashcards) berbentuk SOALAN SUBJEKTIF berdasarkan SEMUA NOTA pengguna di bawah.
-
-PERATURAN WAJIB (DILARANG MELANGGAR):
-1. **BILANGAN MINIMUM**: WAJIB jana tepat **12 kad imbas subjektif** (TIADA kurang daripada 12).
-2. **ARAS TAKSONOMI BLOOM C3, C4 DAN C5 SAHAJA (DILARANG C1, C2, ATAU C6)**:
-   - Tepat **4 kad C3 (Mengaplikasi)**
-   - Tepat **5 kad C4 (Menganalisis)**
-   - Tepat **3 kad C5 (Menilai)**
-3. Labelkan setiap kad dengan \`level\`: "C3", "C4", atau "C5" sahaja.
-4. **JAWAPAN POIN RINGKAS**: Pada bahagian belakang (\`backPoints\`), JANGAN tulis ayat panjang atau perenggan. Berikan **3 hingga 5 poin penting** yang padat, jelas dan mudah diingat.
-5. Gunakan sintaks LaTeX (\`$...$\` atau \`$$...$$\`) jika terdapat sebarang formula.
-
-SEMUA NOTA KURSUS:
-${getMaterialContext()}`;
-
+          body.innerHTML = `<div class="py-14 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Membina 12 Kad Imbas Subjektif aras C3, C4 &amp; C5...</p></div>`;
+          const fcPrompt = `Create EXACTLY 12 subjective flashcards (4 C3, 5 C4, 3 C5) in the EXACT SAME LANGUAGE as the notes. Use concise bullet points for backPoints (3-5 short points per card).\n\n${getMaterialContext()}`;
           const fcSchema = {
             type: 'OBJECT',
             properties: {
@@ -959,48 +1374,22 @@ ${getMaterialContext()}`;
                 type: 'ARRAY',
                 items: {
                   type: 'OBJECT',
-                  properties: {
-                    level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] },
-                    front: { type: 'STRING' },
-                    backPoints: { type: 'ARRAY', items: { type: 'STRING' } }
-                  },
+                  properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, front: { type: 'STRING' }, backPoints: { type: 'ARRAY', items: { type: 'STRING' } } },
                   required: ['level', 'front', 'backPoints']
                 }
               }
             },
             required: ['cards']
           };
-
           const result = await callGemini([{ text: fcPrompt }], { jsonSchema: fcSchema });
           c.stepCache.flashcards = { cards: result.cards || [], idx: 0 };
           saveCoursesToStorage(); renderCachedStep('flashcards'); markStepDone('flashcards');
-          showToast(`${(result.cards || []).length} Kad Imbas Subjektif (C3–C5) siap dijana!`, 'success');
           return;
         }
 
         if (stepId === 'quiz') {
-          body.innerHTML = `<div class="py-14 text-center space-y-3">
-            <div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div>
-            <p class="text-sm font-bold text-amber-300">Membina 20 soalan objektif aras C3 hingga C5 (C4 paling banyak)...</p>
-            <p class="text-xs text-slate-400">Taburan: 6 soalan C3 • 10 soalan C4 • 4 soalan C5 • Pengganggu seimbang &amp; penjelasan penuh.</p>
-          </div>`;
-
-          const quizPrompt = `Anda ialah Pakar Penggubal Item Peperiksaan Objektif KBAT Pengajian Tinggi (IPG/IPT).
-TUGAS: Bina TEPAT 20 SOALAN OBJEKTIF (Aneka Pilihan A, B, C, D) yang berasaskan kepada **SEMUA NOTA** pengguna di bawah.
-
-PERATURAN WAJIB (DILARANG MELANGGAR):
-1. **ARAS C3 HINGGA C5 SAHAJA (TIADA C1, C2, ATAU C6)**:
-   - Tepat **6 soalan C3 (Mengaplikasi)** (30%)
-   - Tepat **10 soalan C4 (Menganalisis)** (50% — **BILANGAN PALING BANYAK**)
-   - Tepat **4 soalan C5 (Menilai)** (20%)
-2. Labelkan setiap soalan dengan \`level\` tepat: "C3", "C4", atau "C5" sahaja.
-3. **JAWAPAN PALING PANJANG BUKAN JAWAPAN BETUL**: Pastikan panjang ayat bagi kesemua 4 pilihan jawapan (A, B, C, D) adalah **SEIMBANG & SERAGAM**.
-4. **PENGGANGGU (DISTRACTORS) BENAR-BENAR BERFUNGSI**: Semua 3 pilihan salah MESTI munasabah dan rapat dengan topik/istilah yang sama.
-5. **PENJELASAN MENDALAM ("KENAPA & MENGAPA")**: Terangkan mengapa jawapan tersebut betul serta mengapa pengganggu lain kurang tepat.
-
-SEMUA NOTA KURSUS:
-${getMaterialContext()}`;
-
+          body.innerHTML = `<div class="py-14 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Membina 20 soalan objektif aras C3 hingga C5 (C4 paling banyak)...</p></div>`;
+          const quizPrompt = `Create EXACTLY 20 multiple-choice questions (6 C3, 10 C4, 4 C5) based on ALL notes below in the EXACT SAME LANGUAGE as the notes. Make all 4 options balanced in length (the longest option must NOT be the correct answer). Distractors must be plausible. Provide clear explanation of why the answer is correct.\n\n${getMaterialContext()}`;
           const quizSchema = {
             type: 'OBJECT',
             properties: {
@@ -1008,47 +1397,28 @@ ${getMaterialContext()}`;
                 type: 'ARRAY',
                 items: {
                   type: 'OBJECT',
-                  properties: {
-                    level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] },
-                    q: { type: 'STRING' },
-                    options: { type: 'ARRAY', items: { type: 'STRING' } },
-                    correctIndex: { type: 'INTEGER' },
-                    explanation: { type: 'STRING' }
-                  },
+                  properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, q: { type: 'STRING' }, options: { type: 'ARRAY', items: { type: 'STRING' } }, correctIndex: { type: 'INTEGER' }, explanation: { type: 'STRING' } },
                   required: ['level', 'q', 'options', 'correctIndex', 'explanation']
                 }
               }
             },
             required: ['questions']
           };
-
           const result = await callGemini([{ text: quizPrompt }], { jsonSchema: quizSchema });
           c.stepCache.quiz = { questions: result.questions || [], answers: {} };
           saveCoursesToStorage(); renderCachedStep('quiz'); markStepDone('quiz');
-          showToast(`${(result.questions || []).length} Soalan Objektif (C3–C5, majoriti C4) siap dijana!`, 'success');
           return;
         }
 
-        body.innerHTML = `<div class="py-14 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-semibold text-amber-300">Menjana bahan bagi ${escapeHtml(c.code)}...</p></div>`;
-
         if (stepId === 'examtips') {
           if (forceRegen) c.examTipsVersion = (c.examTipsVersion || 0) + 1;
-          const todayKey = new Date().toISOString().split('T')[0];
-          const nick = state.studentNickname || 'Sahabat';
-          const seedStr = `${nick}_${c.code}_${todayKey}_v${c.examTipsVersion || 0}`;
-          c.stepCache[stepId] = buildOfflineExamTips(c, nick, seedStr);
-          saveCoursesToStorage(); renderCachedStep(stepId); markStepDone(stepId); return;
+          const seedStr = `${state.studentNickname || 'Sahabat'}_${c.code}_${new Date().toISOString().split('T')[0]}_v${c.examTipsVersion || 0}`;
+          c.stepCache.examtips = buildOfflineExamTips(c, state.studentNickname || 'Sahabat', seedStr);
+          saveCoursesToStorage(); renderCachedStep('examtips'); markStepDone('examtips');
+          return;
         }
 
-        const md = await callGemini([{
-          text: `Jana kandungan langkah "${stepId}" dalam Bahasa Melayu.
-PERATURAN WAJIB UNTUK SEMUA SOALAN SUBJEKTIF:
-- Jika bahagian ini mengandungi soalan subjektif (seperti Pelajaran Teks Pintar, Ulangan, Peperiksaan Percubaan Lisan, atau Peperiksaan Percubaan Bertulis), WAJIB jana **sekurang-kurangnya 12 SOALAN SUBJEKTIF**.
-- Gunakan **aras Taksonomi Bloom C3 (Mengaplikasi), C4 (Menganalisis) dan C5 (Menilai) SAHAJA** (4 soalan C3, 5 soalan C4, 3 soalan C5). Labelkan setiap soalan dengan tag \`[C3]\`, \`[C4]\`, atau \`[C5]\`. DILARANG C1, C2, atau C6.
-- Gunakan LaTeX ($...$ atau $$...$$) untuk semua formula.
-
-${getMaterialContext()}`
-        }]);
+        const md = await callGemini([{ text: `Generate content for step "${stepId}" in the EXACT SAME LANGUAGE as the notes. If it includes subjective questions, generate at least 12 questions at levels C3, C4, and C5 ONLY.\n\n${getMaterialContext()}` }]);
         c.stepCache[stepId] = md; saveCoursesToStorage(); renderCachedStep(stepId); markStepDone(stepId);
       } catch (e) {
         body.innerHTML = `<div class="p-4 rounded-2xl bg-rose-950/40 border border-rose-500/40 text-sm text-rose-200">Ralat: ${escapeHtml(e.message)}</div>`;
@@ -1060,6 +1430,7 @@ ${getMaterialContext()}`
     function renderCachedStep(stepId) {
       const c = getActiveCourse();
       if (stepId === 'guided') return renderGuidedChaptersWorkspace(c.stepCache[stepId]);
+      if (stepId === 'mindmap') return renderMindMapsWorkspace(c.stepCache[stepId]);
       if (stepId === 'flashcards') return renderFlashcardsWorkspace(c.stepCache[stepId]);
       if (stepId === 'quiz') return renderQuizWorkspace(c.stepCache[stepId]);
       if (stepId === 'examtips') return renderExamTipsWorkspace(c.stepCache[stepId]);
@@ -1068,46 +1439,27 @@ ${getMaterialContext()}`
       renderMathInElementSafe(body);
     }
 
-    // KAD IMBAS / FLASHCARDS (MIN. 12 SOALAN SUBJEKTIF C3–C5, JAWAPAN POIN RINGKAS)
     function renderFlashcardsWorkspace(data) {
       const body = document.getElementById('ws-body');
       const cards = (data && Array.isArray(data.cards)) ? data.cards : [];
-      if (!cards.length) {
-        body.innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"⚡ Jana 12+ Kad (C3–C5)"</strong> untuk membina <strong>sekurang-kurangnya 12 kad imbas subjektif</strong>.</div>`;
-        return;
-      }
+      if (!cards.length) { body.innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"⚡ Jana 12+ Kad (C3–C5)"</strong>.</div>`; return; }
       const idx = Math.min(data.idx || 0, cards.length - 1);
       const card = cards[idx];
-      const countByLevel = { C3: 0, C4: 0, C5: 0 };
-      cards.forEach(item => { if (countByLevel[item.level] !== undefined) countByLevel[item.level]++; });
-      const points = Array.isArray(card.backPoints) && card.backPoints.length
-        ? card.backPoints
-        : String(card.back || '').split(/\r?\n|•|-/).map(s => s.trim()).filter(Boolean);
-
       body.innerHTML = `
         <div class="max-w-2xl mx-auto space-y-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-[#2B0C17] border border-amber-500/40 px-4 py-3 text-xs font-mono">
-            <span class="text-amber-300 font-bold">KAD ${idx + 1} / ${cards.length} (C3: ${countByLevel.C3} • C4: ${countByLevel.C4} • C5: ${countByLevel.C5})</span>
-            <span class="px-2 py-0.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 font-extrabold">ARAS ${escapeHtml(card.level || 'C4')}</span>
+          <div class="flex items-center justify-between rounded-2xl bg-[#2B0C17] border border-amber-500/40 px-4 py-3 text-xs font-mono">
+            <span class="text-amber-300 font-bold">KAD ${idx + 1} / ${cards.length}</span>
+            <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 font-extrabold">ARAS ${escapeHtml(card.level || 'C4')}</span>
           </div>
-
           <div class="rounded-3xl bg-gradient-to-br from-nova-card to-nova-bg border-2 border-amber-500/50 p-6 sm:p-8 shadow-xl space-y-4">
-            <div>
-              <div class="text-[10px] font-mono uppercase text-amber-400 mb-2">SOALAN SUBJEKTIF [${escapeHtml(card.level || 'C4')}]</div>
-              <div class="text-base sm:text-lg font-extrabold text-white leading-snug">${escapeHtml(card.front)}</div>
-            </div>
-            <div class="pt-4 border-t border-nova-border">
-              <div class="text-[10px] font-mono uppercase text-emerald-300 mb-2.5">POIN JAWAPAN PENTING (MUDAH DIINGAT)</div>
-              <ul class="space-y-2 text-sm text-amber-50 font-medium">
-                ${points.map(pt => `<li class="flex items-start gap-2.5"><span class="text-amber-400 font-extrabold">•</span><span>${escapeHtml(pt)}</span></li>`).join('')}
-              </ul>
-            </div>
+            <div class="text-base sm:text-lg font-extrabold text-white leading-snug">${escapeHtml(card.front)}</div>
+            <ul class="space-y-2 text-sm text-amber-50 font-medium pt-4 border-t border-nova-border">
+              ${(card.backPoints || []).map(pt => `<li class="flex items-start gap-2.5"><span class="text-amber-400 font-extrabold">•</span><span>${escapeHtml(pt)}</span></li>`).join('')}
+            </ul>
           </div>
-
           <div class="flex items-center justify-center gap-3">
-            <button onclick="navigateFlashcard(-1)" class="px-4 py-2.5 rounded-xl bg-nova-card border border-nova-border text-amber-200 font-bold text-xs sm:text-sm">← Kad Sebelum</button>
-            <button onclick="rateFlashcard(false)" class="px-4 py-2.5 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-200 font-bold text-xs sm:text-sm">🔁 Perlu Ulang</button>
-            <button onclick="rateFlashcard(true)" class="px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm">✓ Sudah Ingat</button>
+            <button onclick="navigateFlashcard(-1)" class="px-4 py-2.5 rounded-xl bg-nova-card border border-nova-border text-amber-200 font-bold text-xs">← Sebelum</button>
+            <button onclick="navigateFlashcard(1)" class="px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs">Seterusnya →</button>
           </div>
         </div>
       `;
@@ -1115,152 +1467,74 @@ ${getMaterialContext()}`
     }
 
     function navigateFlashcard(delta) {
-      const c = getActiveCourse();
-      if (!c || !c.stepCache?.flashcards?.cards?.length) return;
-      const data = c.stepCache.flashcards;
-      data.idx = (data.idx + delta + data.cards.length) % data.cards.length;
-      saveCoursesToStorage();
-      renderFlashcardsWorkspace(data);
+      const c = getActiveCourse(); if (!c?.stepCache?.flashcards?.cards?.length) return;
+      const d = c.stepCache.flashcards;
+      d.idx = (d.idx + delta + d.cards.length) % d.cards.length;
+      saveCoursesToStorage(); renderFlashcardsWorkspace(d);
     }
 
-    function rateFlashcard(known) {
-      const c = getActiveCourse();
-      if (!c || !c.stepCache?.flashcards?.cards?.length) return;
-      const data = c.stepCache.flashcards;
-      const card = data.cards[data.idx];
-      if (!known && card) {
-        c.weakPoints = c.weakPoints || [];
-        c.weakPoints.push(`[${card.level || 'C4'}] ${card.front}`);
-      } else {
-        addXP(10);
-      }
-      data.idx = (data.idx + 1) % data.cards.length;
-      saveCoursesToStorage();
-      renderFlashcardsWorkspace(data);
-    }
-
-    // KUIZ 20 SOALAN OBJEKTIF C3–C5 (MAJORITI C4)
     function renderQuizWorkspace(data) {
       const body = document.getElementById('ws-body');
       const qs = (data && Array.isArray(data.questions)) ? data.questions : [];
-      if (!qs.length) {
-        body.innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"⚡ Jana 20 Soalan (C3–C5)"</strong> untuk membina <strong>20 soalan objektif</strong> dengan <strong>C4 paling banyak</strong>.</div>`;
-        return;
-      }
-
+      if (!qs.length) { body.innerHTML = `<div class="text-center py-10 text-slate-300 text-sm">Klik <strong>"⚡ Jana 20 Soalan (C3–C5)"</strong>.</div>`; return; }
       const answers = data.answers || {};
-      const answeredCount = Object.keys(answers).length;
-      const correctCount = qs.reduce((acc, item, idx) => acc + (answers[idx] === item.correctIndex ? 1 : 0), 0);
-      const countByLevel = { C3: 0, C4: 0, C5: 0 };
-      qs.forEach(item => { if (countByLevel[item.level] !== undefined) countByLevel[item.level]++; });
-
-      const levelColors = {
-        C3: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
-        C4: 'bg-amber-500/20 text-amber-300 border-amber-400/60',
-        C5: 'bg-rose-500/15 text-rose-300 border-rose-500/40'
-      };
-
+      const letters = ['A', 'B', 'C', 'D'];
       body.innerHTML = `
-        <div class="space-y-5">
-          <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-[#2B0C17] border border-amber-500/40 p-4">
-            <div>
-              <div class="text-[11px] font-mono text-amber-300 font-bold uppercase">KUIZ OBJEKTIF KBAT • ARAS C3–C5 SAHAJA (MAJORITI C4)</div>
-              <h4 class="text-base font-extrabold text-white mt-0.5">${qs.length} Soalan — C3: ${countByLevel.C3} • C4: ${countByLevel.C4} • C5: ${countByLevel.C5}</h4>
-            </div>
-            <div class="flex items-center gap-3 font-mono text-xs">
-              <span class="px-3 py-1.5 rounded-xl bg-nova-bg border border-nova-border text-slate-200">Dijawab: <strong class="text-amber-300">${answeredCount}/${qs.length}</strong></span>
-              <span class="px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300">Skor: <strong>${correctCount}</strong></span>
-            </div>
-          </div>
-
-          <div class="space-y-4">
-            ${qs.map((item, qi) => {
-              const picked = answers[qi];
-              const isAnswered = picked !== undefined;
-              const badgeCls = levelColors[item.level] || levelColors.C4;
-              const letters = ['A', 'B', 'C', 'D'];
-              return `
-                <div class="p-4 sm:p-5 rounded-2xl bg-nova-bg border border-nova-border space-y-3">
-                  <div class="flex items-start justify-between gap-3">
-                    <div class="text-sm sm:text-base font-bold text-white leading-snug">
-                      <span class="text-amber-400 font-mono mr-1.5">S${qi + 1}.</span>${escapeHtml(item.q)}
-                    </div>
-                    <span class="px-2 py-0.5 rounded-md border font-mono text-[10px] font-extrabold shrink-0 ${badgeCls}">${escapeHtml(item.level || 'C4')}</span>
-                  </div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    ${(item.options || []).map((opt, oi) => {
-                      let cls = 'bg-nova-card border-nova-border text-slate-100 hover:border-amber-400';
-                      if (isAnswered) {
-                        if (oi === item.correctIndex) cls = 'bg-emerald-500/20 border-emerald-400 text-emerald-100 font-bold';
-                        else if (oi === picked) cls = 'bg-rose-500/20 border-rose-400 text-rose-100';
-                        else cls = 'bg-nova-card/40 border-nova-border/50 text-slate-400';
-                      }
-                      return `<button ${isAnswered ? 'disabled' : `onclick="answerQuizV30(${qi}, ${oi})"`} class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition ${cls}">
-                        <span class="font-mono font-bold mr-2">${letters[oi] || (oi + 1)}.</span>${escapeHtml(opt)}
-                      </button>`;
-                    }).join('')}
-                  </div>
-                  ${isAnswered ? `
-                    <div class="p-3.5 rounded-xl bg-[#1A070D] border border-amber-500/40 text-xs sm:text-sm text-amber-50 leading-relaxed space-y-1">
-                      <div class="font-extrabold ${picked === item.correctIndex ? 'text-emerald-300' : 'text-rose-300'}">
-                        ${picked === item.correctIndex ? '✅ Tepat!' : `✕ Kurang tepat. Jawapan betul ialah ${letters[item.correctIndex] || (item.correctIndex + 1)}.`}
-                      </div>
-                      <p><strong>💡 Penjelasan (Kenapa &amp; Mengapa):</strong> ${escapeHtml(item.explanation)}</p>
-                    </div>
-                  ` : ''}
+        <div class="space-y-4">
+          ${qs.map((item, qi) => {
+            const picked = answers[qi]; const isAnswered = picked !== undefined;
+            return `
+              <div class="p-4 sm:p-5 rounded-2xl bg-nova-bg border border-nova-border space-y-3">
+                <div class="text-sm sm:text-base font-bold text-white"><span class="text-amber-400 font-mono mr-1.5">S${qi + 1} [${escapeHtml(item.level || 'C4')}].</span>${escapeHtml(item.q)}</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  ${(item.options || []).map((opt, oi) => {
+                    let cls = 'bg-nova-card border-nova-border text-slate-100 hover:border-amber-400';
+                    if (isAnswered) {
+                      if (oi === item.correctIndex) cls = 'bg-emerald-500/20 border-emerald-400 text-emerald-100 font-bold';
+                      else if (oi === picked) cls = 'bg-rose-500/20 border-rose-400 text-rose-100';
+                      else cls = 'bg-nova-card/40 border-nova-border/50 text-slate-400';
+                    }
+                    return `<button ${isAnswered ? 'disabled' : `onclick="answerQuizV32(${qi}, ${oi})"`} class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition ${cls}"><span class="font-mono font-bold mr-2">${letters[oi]}.</span>${escapeHtml(opt)}</button>`;
+                  }).join('')}
                 </div>
-              `;
-            }).join('')}
-          </div>
+                ${isAnswered ? `<div class="p-3 rounded-xl bg-[#1A070D] border border-amber-500/40 text-xs text-amber-50"><strong>💡 Penjelasan:</strong> ${escapeHtml(item.explanation)}</div>` : ''}
+              </div>
+            `;
+          }).join('')}
         </div>
       `;
       renderMathInElementSafe(body);
     }
 
-    function answerQuizV30(qi, oi) {
-      const c = getActiveCourse();
-      if (!c || !c.stepCache?.quiz) return;
-      const data = c.stepCache.quiz;
-      data.answers[qi] = oi;
-      const item = data.questions[qi];
-      if (item && oi !== item.correctIndex) {
-        c.weakPoints = c.weakPoints || [];
-        c.weakPoints.push(`[${item.level || 'C4'}] ${item.q}`);
-      } else {
-        addXP(10);
-      }
-      saveCoursesToStorage();
-      renderQuizWorkspace(data);
+    function answerQuizV32(qi, oi) {
+      const c = getActiveCourse(); if (!c?.stepCache?.quiz) return;
+      c.stepCache.quiz.answers[qi] = oi;
+      saveCoursesToStorage(); renderQuizWorkspace(c.stepCache.quiz);
     }
 
-    // TIP HARI PEPERIKSAAN
     function buildOfflineExamTips(course, nickname, seedStr) {
       const qPicked = pickDeterministic(QURAN_BANK, 3, seedStr + '_Q');
       const hPicked = pickDeterministic(HADITH_BANK, 2, seedStr + '_H');
       const dPicked = pickDeterministic(DOA_BANK, 2, seedStr + '_D');
       const bPicked = pickDeterministic(REAL_BOOKS, 3, seedStr + '_B');
       const tone = pickDeterministic(TONE_OPTIONS, 1, seedStr + '_T')[0];
-      const nameLabel = nickname || 'Sahabat';
       return {
         tone,
-        opening: `Assalamualaikum ${nameLabel}! Bagi persediaan **${course.subjectTitle}**, teruskan usaha terakhir anda dengan hati yang tenang.`,
+        opening: `Assalamualaikum ${nickname}! Bagi persediaan **${course.subjectTitle}**, teruskan usaha terakhir anda dengan hati yang tenang.`,
         tips: {
           malam: `Semak ringkasan poin bagi format ${course.examFormat || 'Campuran'} dan tidur cukup.`,
           pagi: `Bangun awal, berdoa kepada Allah memohon ketenangan, kemudian **langkah ke-2: minta restu dan doa daripada ibu bapa**.`,
           dewan: `Baca arahan kertas dengan teliti dan agihkan masa secara adil.`
         },
-        books: bPicked.map(title => ({ title, insight: `Gunakan prinsip daripada *${title}* untuk pengurusan tenaga dan ketenangan minda.` })),
-        quranRefs: qPicked.map(q => ({ id: q.id, link: `Ayat bertema ${q.tema.toLowerCase()} ini mengingatkan kita supaya kekal tenang.` })),
-        hadithRefs: hPicked.map(h => ({ id: h.id, link: `Pesan hadis bertema ${h.tema.toLowerCase()} ini menjadi penguat semangat.` })),
-        doaRefs: dPicked.map(d => ({ id: d.id, link: `Amalkan doa ini sebelum masuk ke dewan peperiksaan.` }))
+        books: bPicked,
+        quranRefs: qPicked,
+        hadithRefs: hPicked,
+        doaRefs: dPicked
       };
     }
 
     function renderExamTipsWorkspace(data) {
       const body = document.getElementById('ws-body');
-      const qItems = (data.quranRefs || []).map(r => ({ ...QURAN_BANK.find(q => q.id === r.id), link: r.link })).filter(x => x.id);
-      const hItems = (data.hadithRefs || []).map(r => ({ ...HADITH_BANK.find(h => h.id === r.id), link: r.link })).filter(x => x.id);
-      const dItems = (data.doaRefs || []).map(r => ({ ...DOA_BANK.find(d => d.id === r.id), link: r.link })).filter(x => x.id);
       body.innerHTML = `<div class="space-y-5">
         <div class="rounded-2xl bg-[#2B0C17] border border-amber-500/40 p-5 space-y-2"><span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-mono text-[10px]">NADA: ${escapeHtml(data.tone)}</span><div class="prose-nova text-sm">${marked.parse(data.opening || '')}</div></div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
@@ -1268,13 +1542,13 @@ ${getMaterialContext()}`
           <div class="p-4 rounded-2xl bg-[#2A0D16] border border-amber-400/50"><div class="text-xs font-extrabold text-amber-300">🌅 Pagi (Doa &amp; Restu Ibu Bapa)</div><p class="text-xs text-amber-50 mt-1">${escapeHtml(data.tips.pagi)}</p></div>
           <div class="p-4 rounded-2xl bg-nova-bg border border-nova-border"><div class="text-xs font-extrabold text-amber-300">🏛️ Dewan</div><p class="text-xs text-slate-200 mt-1">${escapeHtml(data.tips.dewan)}</p></div>
         </div>
-        <div class="space-y-2">${qItems.map(q => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-amber-500/35"><div class="text-[10px] font-mono text-amber-300">${q.id} • ${escapeHtml(q.sumber)}</div><p dir="rtl" class="font-arabic text-xl text-amber-100 text-right">${q.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(q.terjemahan)}"</p></div>`).join('')}</div>
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">${hItems.map(h => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-rose-500/35"><div class="text-[10px] font-mono text-rose-200">${h.id} • ${escapeHtml(h.sumber)}</div><p dir="rtl" class="font-arabic text-lg text-amber-100 text-right">${h.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(h.terjemahan)}"</p></div>`).join('')}${dItems.map(d => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-amber-400/35"><div class="text-[10px] font-mono text-amber-300">${d.id} • ${escapeHtml(d.sumber)}</div><p dir="rtl" class="font-arabic text-lg text-amber-100 text-right">${d.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(d.terjemahan)}"</p></div>`).join('')}</div>
+        <div class="space-y-2">${(data.quranRefs || []).map(q => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-amber-500/35"><div class="text-[10px] font-mono text-amber-300">${q.id} • ${escapeHtml(q.sumber)}</div><p dir="rtl" class="font-arabic text-xl text-amber-100 text-right">${q.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(q.terjemahan)}"</p></div>`).join('')}</div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">${(data.hadithRefs || []).map(h => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-rose-500/35"><div class="text-[10px] font-mono text-rose-200">${h.id} • ${escapeHtml(h.sumber)}</div><p dir="rtl" class="font-arabic text-lg text-amber-100 text-right">${h.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(h.terjemahan)}"</p></div>`).join('')}${(data.doaRefs || []).map(d => `<div class="p-3.5 rounded-xl bg-[#1A070D] border border-amber-400/35"><div class="text-[10px] font-mono text-amber-300">${d.id} • ${escapeHtml(d.sumber)}</div><p dir="rtl" class="font-arabic text-lg text-amber-100 text-right">${d.arab}</p><p class="text-xs text-slate-100 italic">"${escapeHtml(d.terjemahan)}"</p></div>`).join('')}</div>
       </div>`;
     }
 
     // TUTOR & PODCAST
-    function clearTutorChat() { document.getElementById('tutor-messages').innerHTML = `<div class="bg-nova-card border border-nova-border rounded-2xl px-4 py-3 text-sm text-slate-100 max-w-2xl">Hai! Saya <strong>Tutor IlmuNova v3.0</strong>. Tanya soalan atau formula bila-bila masa.</div>`; }
+    function clearTutorChat() { document.getElementById('tutor-messages').innerHTML = `<div class="bg-nova-card border border-nova-border rounded-2xl px-4 py-3 text-sm text-slate-100 max-w-2xl">Hai! Saya <strong>Tutor IlmuNova v3.2</strong>. Saya akan menjawab mengikut bahasa asal nota anda.</div>`; }
     async function sendTutorMessage() {
       const input = document.getElementById('tutor-input'); const text = input.value.trim(); if (!text) return;
       const box = document.getElementById('tutor-messages');
@@ -1287,14 +1561,195 @@ ${getMaterialContext()}`
       } catch (e) { showToast(e.message, 'error'); }
     }
     async function generatePodcastEpisode() {
-      const out = document.getElementById('podcast-script-content'); out.innerHTML = '<div class="text-amber-300 font-mono text-xs">⏳ Menulis skrip Aina &amp; Hakim...</div>';
-      try { const script = await callGemini([{ text: `Tulis skrip podcast natural 8 baris antara Aina & Hakim:\n${getMaterialContext()}` }]); out.innerHTML = script.split(/\r?\n/).filter(Boolean).map(l => `<div class="p-3 rounded-xl bg-nova-card border border-nova-border">${escapeHtml(l)}</div>`).join(''); markStepDone('podcast'); } catch (e) { showToast(e.message, 'error'); }
+      const c = getActiveCourse();
+      const btn = document.getElementById('btn-gen-podcast');
+      const sp = document.getElementById('pod-spinner');
+      const out = document.getElementById('podcast-script-content');
+      const progWrap = document.getElementById('podcast-progress-wrap');
+      const progBar = document.getElementById('podcast-progress-bar');
+      const progPct = document.getElementById('podcast-progress-pct');
+      const progStatus = document.getElementById('podcast-progress-status');
+      const playerBox = document.getElementById('podcast-player-box');
+      const audioEl = document.getElementById('podcast-audio-el');
+      const dlLink = document.getElementById('podcast-download-link');
+      const fallbackCtrl = document.getElementById('podcast-fallback-controls');
+
+      const setProgress = (pct, text) => {
+        progWrap.classList.remove('hidden');
+        progBar.style.width = `${pct}%`;
+        progPct.textContent = `${pct}%`;
+        progStatus.innerHTML = pct < 100
+          ? `<span class="w-3.5 h-3.5 border-2 border-amber-400/30 border-t-amber-400 rounded-full animate-spin inline-block"></span> ${escapeHtml(text)}`
+          : `✅ ${escapeHtml(text)}`;
+      };
+
+      if (btn) btn.disabled = true;
+      if (sp) sp.classList.remove('hidden');
+      playerBox.classList.add('hidden');
+      setProgress(15, 'Langkah 1/3: Menganalisis isi penting nota & menulis skrip Aina & Hakim...');
+
+      try {
+        const scriptPrompt = `Write a deeply meaningful, engaging, and natural 8 to 10-line podcast discussion script between TWO human hosts:
+- **Aina** (Female host — warm, curious, explains concepts clearly with relatable analogies)
+- **Hakim** (Male host — enthusiastic, analytical, connects points to exam application)
+
+STRICT RULES:
+1. Base the ENTIRE discussion strictly on the key concepts, facts, formulas, and exam-critical takeaways from the course notes below (no fluff).
+2. Keep 100% of the EXACT SAME LANGUAGE as the notes (e.g., English if notes are in English, Bahasa Melayu if notes are in Bahasa Melayu).
+3. Use natural spoken reactions, questions, pauses ("..."), and conversational flow so it sounds like two real people discussing — NOT a stiff robot.
+4. Format strictly as:
+Aina: ...
+Hakim: ...
+No stage directions, no markdown asterisks.
+
+${getMaterialContext()}`;
+
+        const script = await callGemini([{ text: scriptPrompt }]);
+        if (c) { c.podcastRawText = script; saveCoursesToStorage(); }
+
+        const lines = script.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        out.innerHTML = lines.map(l => {
+          const isAina = /^Aina:/i.test(l);
+          const isHakim = /^Hakim:/i.test(l);
+          const cls = isAina ? 'text-amber-300 font-semibold' : isHakim ? 'text-rose-300 font-semibold' : 'text-slate-200';
+          const badge = isAina ? '👩 Aina' : isHakim ? '👨 Hakim' : '💬';
+          const clean = l.replace(/^(Aina|Hakim):\s*/i, '');
+          return `<div class="p-3.5 rounded-xl bg-nova-card border border-nova-border leading-relaxed"><span class="text-xs font-mono uppercase mr-2 ${cls}">${badge}:</span><span class="text-slate-100">${escapeHtml(clean)}</span></div>`;
+        }).join('');
+
+        setProgress(50, 'Langkah 2/3: Menjana audio suara natural (Aina • Wanita & Hakim • Lelaki)...');
+        document.getElementById('podcast-ep-title').textContent = `Episod: ${c ? c.subjectTitle : 'Ulang Kaji IlmuNova'}`;
+
+        // Simulasi pergerakan peratusan halus semasa menunggu TTS siap
+        let fakePct = 52;
+        const pctTimer = setInterval(() => {
+          if (fakePct < 90) {
+            fakePct += 3;
+            setProgress(fakePct, 'Langkah 2/3: Membentuk intonasi & gaya perbincangan 2 hos...');
+          }
+        }, 700);
+
+        try {
+          const wavBlob = await callGeminiMultiSpeakerTTS(script);
+          clearInterval(pctTimer);
+          const url = URL.createObjectURL(wavBlob);
+          audioEl.src = url;
+          audioEl.classList.remove('hidden');
+          fallbackCtrl.classList.add('hidden');
+          dlLink.href = url;
+          dlLink.download = `${c ? c.code.toLowerCase() : 'ilmunova'}-podcast.wav`;
+          dlLink.classList.remove('hidden');
+          playerBox.classList.remove('hidden');
+          setProgress(100, 'Langkah 3/3: Audio Podcast AI (Aina & Hakim) siap dimainkan!');
+          showToast('Audio Podcast AI natural siap dimainkan!', 'success');
+        } catch (ttsErr) {
+          clearInterval(pctTimer);
+          audioEl.classList.add('hidden');
+          dlLink.classList.add('hidden');
+          fallbackCtrl.classList.remove('hidden');
+          playerBox.classList.remove('hidden');
+          setProgress(100, 'Skrip siap! Audio TTS pelayan tidak tersedia — guna butang Suara Pelayar di bawah.');
+          showToast('Guna butang "Mainkan Perbincangan (Suara Pelayar)" untuk mendengar.', 'info');
+        }
+
+        markStepDone('podcast');
+      } catch (e) {
+        setProgress(0, 'Gagal menjana podcast.');
+        progWrap.classList.add('hidden');
+        showToast(e.message, 'error');
+      } finally {
+        if (sp) sp.classList.add('hidden');
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    function base64ToArrayBuffer(b64) {
+      const bin = atob(b64); const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes.buffer;
+    }
+
+    function pcm16ToWavBlob(int16Arr, sampleRate = 24000) {
+      const buffer = new ArrayBuffer(44 + int16Arr.length * 2);
+      const view = new DataView(buffer);
+      const writeStr = (o, s) => { for (let i = 0; i < s.length; i++) view.setUint8(o + i, s.charCodeAt(i)); };
+      writeStr(0, 'RIFF'); view.setUint32(4, 36 + int16Arr.length * 2, true); writeStr(8, 'WAVE');
+      writeStr(12, 'fmt '); view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+      writeStr(36, 'data'); view.setUint32(40, int16Arr.length * 2, true);
+      for (let i = 0, offset = 44; i < int16Arr.length; i++, offset += 2) view.setInt16(offset, int16Arr[i], true);
+      return new Blob([view], { type: 'audio/wav' });
+    }
+
+    async function callGeminiMultiSpeakerTTS(scriptText) {
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(aiConfig.apiKey || '')}`;
+      const payload = {
+        contents: [{
+          parts: [{
+            text: `Perform this two-host educational podcast conversation with VERY NATURAL human voices, warm conversational chemistry, expressive pitch variation, and natural breathing pauses (NOT robotic or monotone).
+- Aina (Female) speaks warmly, thoughtfully, and clearly.
+- Hakim (Male) speaks enthusiastically, naturally, and engagingly.
+Keep the EXACT language of the script:
+
+${scriptText}`
+          }]
+        }],
+        generationConfig: {
+          responseModalities: ['AUDIO'],
+          speechConfig: {
+            multiSpeakerVoiceConfig: {
+              speakerVoiceConfigs: [
+                { speaker: 'Aina', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Aoede' } } },
+                { speaker: 'Hakim', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Puck' } } }
+              ]
+            }
+          }
+        },
+        model: 'gemini-2.5-flash-preview-tts'
+      };
+      const res = await fetch(apiUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      if (!res.ok) throw new Error(`TTS HTTP ${res.status}`);
+      const json = await res.json();
+      const part = json?.candidates?.[0]?.content?.parts?.[0];
+      if (!part?.inlineData?.data) throw new Error('Tiada data audio TTS.');
+      const rateMatch = (part.inlineData.mimeType || '').match(/rate=(\d+)/);
+      return pcm16ToWavBlob(new Int16Array(base64ToArrayBuffer(part.inlineData.data)), rateMatch ? parseInt(rateMatch[1], 10) : 24000);
+    }
+
+    function playPodcastBrowserSpeech() {
+      const c = getActiveCourse();
+      if (!c?.podcastRawText || !('speechSynthesis' in window)) return showToast('Tiada skrip audio lagi.', 'error');
+      window.speechSynthesis.cancel();
+      const voices = window.speechSynthesis.getVoices() || [];
+      const msVoices = voices.filter(v => /ms|id/i.test(v.lang));
+      const lines = c.podcastRawText.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+      lines.forEach((line, idx) => {
+        const isAina = /^Aina:/i.test(line);
+        const cleanText = line.replace(/^(Aina|Hakim):\s*/i, '');
+        const u = new SpeechSynthesisUtterance(cleanText);
+        u.lang = msVoices[0]?.lang || 'ms-MY';
+        if (msVoices.length > 1) u.voice = isAina ? msVoices[0] : msVoices[1];
+        else if (msVoices[0]) u.voice = msVoices[0];
+        u.rate = isAina ? 0.96 : 0.92;
+        u.pitch = isAina ? 1.15 : 0.85;
+        if (idx === 0) showToast('🎧 Memainkan perbincangan Aina & Hakim...', 'info');
+        window.speechSynthesis.speak(u);
+      });
     }
 
     window.addEventListener('DOMContentLoaded', () => {
-      loadAiEngineSettings(); loadCoursesFromStorage();
+      loadAiEngineSettings();
+      loadCoursesFromStorage();
       document.getElementById('prog-xp').textContent = state.xp;
-      syncUIFromActiveCourse(); clearTutorChat(); switchMainView('examprep');
+      const sariDrop = document.getElementById('sarimd-dropzone');
+      if (sariDrop) {
+        ['dragenter', 'dragover'].forEach(ev => sariDrop.addEventListener(ev, e => { e.preventDefault(); e.stopPropagation(); sariDrop.classList.add('border-amber-400', 'bg-amber-500/10'); }));
+        ['dragleave', 'drop'].forEach(ev => sariDrop.addEventListener(ev, e => { e.preventDefault(); e.stopPropagation(); sariDrop.classList.remove('border-amber-400', 'bg-amber-500/10'); }));
+        sariDrop.addEventListener('drop', e => { const files = Array.from(e.dataTransfer.files || []); if (files.length) runSariMDConversion(files); });
+      }
+      syncUIFromActiveCourse();
+      clearTutorChat();
+      switchMainView('examprep');
     });
   </script>
 </body>
