@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IlmuNova AI v3.7 — Podcast Pro (Semua Bab &amp; Formula KaTeX)</title>
+  <title>IlmuNova AI v3.8 — Strict Language Sync &amp; Podcast Pro</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -123,9 +123,9 @@
         <div>
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-base sm:text-lg tracking-tight text-white">Ilmu<span class="text-amber-400">Nova</span></span>
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35">V3.7 • PODCAST PRO</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35">V3.8 • STRICT LANG SYNC</span>
           </div>
-          <p class="text-[11px] text-amber-200/70 hidden sm:block">Podcast Mendalam Semua Bab (Formula KaTeX Bersih) • Ulang Kaji Tanpa Had</p>
+          <p class="text-[11px] text-amber-200/70 hidden sm:block">Kunci Bahasa Asal Nota Pada Semua 12 Cara Belajar &amp; Podcast</p>
         </div>
       </div>
 
@@ -160,6 +160,9 @@
           <span class="text-xs text-slate-400 italic">Tiada kursus aktif — klik "+ Tambah Kursus Baharu"</span>
         </div>
         <div class="flex items-center gap-2 shrink-0">
+          <span id="detected-lang-badge" class="hidden lg:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-500/35 text-[10px] font-mono font-bold text-sky-300">
+            🌐 Auto
+          </span>
           <button onclick="exportAllCoursesBackup()" title="Muat turun fail sandaran semua kursus (.json)" class="px-2.5 py-1.5 rounded-xl bg-nova-bg hover:bg-nova-card border border-emerald-500/40 text-emerald-300 text-xs font-bold transition whitespace-nowrap">
             💾 Sandaran
           </button>
@@ -272,10 +275,10 @@
     <section id="empty-semester-state" class="hidden rounded-3xl bg-gradient-to-br from-nova-panel via-nova-card to-nova-panel border border-nova-border p-8 sm:p-14 text-center space-y-5 shadow-2xl">
       <div class="w-16 h-16 rounded-2xl bg-amber-500/15 border border-amber-500/35 flex items-center justify-center text-3xl mx-auto">🎓</div>
       <div class="space-y-2 max-w-lg mx-auto">
-        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-mono font-bold">ILMUNOVA V3.7 • PODCAST PRO (SEMUA BAB)</span>
+        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-mono font-bold">ILMUNOVA V3.8 • STRICT LANGUAGE SYNC</span>
         <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tiada Kursus Didaftarkan Lagi</h1>
         <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-          Kini dilengkapi <strong>Podcast Pro</strong> (meliputi kesemua bab dengan formula KaTeX bersih tanpa <code>$$$$</code>), <strong>Ulang Kaji Tanpa Had</strong>, <strong>Peperiksaan Lisan / Viva Pro</strong>, <strong>Storan Kekal Pengguna</strong>, serta butang <strong>Sandaran / Pulih JSON</strong>.
+          Kini dilengkapi <strong>Strict Language Sync</strong> — bahasa semua <strong>12 Cara Belajar termasuk Podcast &amp; suara TTS</strong> dikunci 100% mengikut bahasa asal nota yang dimuat naik (English kekal English, Bahasa Melayu kekal Bahasa Melayu).
         </p>
       </div>
       <div class="flex flex-wrap justify-center gap-3">
@@ -296,7 +299,7 @@
           <div class="lg:col-span-7 space-y-4">
             <div class="flex flex-wrap items-center gap-2">
               <span id="active-course-pill" class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[11px] font-mono font-bold">KURSUS AKTIF: —</span>
-              <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[11px] font-mono font-bold">🎙️ PODCAST SEMUA BAB + ∫ KATEX</span>
+              <span class="px-2.5 py-1 rounded-full bg-sky-500/15 border border-sky-500/35 text-sky-300 text-[11px] font-mono font-bold">🌐 BAHASA DIKUNCI IKUT NOTA</span>
             </div>
             <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               Bersedia untuk <span class="font-mono text-amber-400">peperiksaan</span> semester 2x lebih pantas 🚀
@@ -439,7 +442,7 @@
       <div class="space-y-3">
         <div class="flex flex-wrap items-center gap-2">
           <h2 class="text-lg font-extrabold text-white">Pelan Belajar 12-Langkah (Ulang Kaji Tanpa Had)</h2>
-          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 font-mono text-[10px] font-extrabold">V3.7: PODCAST PRO (SEMUA BAB &amp; KATEX BERSIH)</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 font-mono text-[10px] font-extrabold">V3.8: STRICT LANGUAGE SYNC • PODCAST PRO</span>
         </div>
         <div id="ten-steps-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
       </div>
@@ -466,7 +469,7 @@
       <div class="lg:col-span-4 rounded-3xl bg-nova-panel border border-nova-border p-6 text-center space-y-4">
         <div class="tutor-orb w-24 h-24 rounded-full mx-auto flex items-center justify-center"><span class="text-3xl">✨</span></div>
         <h2 class="text-lg font-extrabold text-white">Tutor AI Peribadi</h2>
-        <p class="text-xs text-amber-400 font-mono">● Formula KaTeX Pro &amp; Multi-Bahasa Aktif</p>
+        <p class="text-xs text-amber-400 font-mono">● Formula KaTeX Pro &amp; Strict Language Sync</p>
       </div>
       <div class="lg:col-span-8 rounded-3xl bg-nova-panel border border-nova-border flex flex-col h-[70vh] overflow-hidden">
         <div class="px-5 py-3.5 bg-nova-card border-b border-nova-border flex items-center justify-between">
@@ -481,13 +484,13 @@
       </div>
     </section>
 
-    <!-- VIEW 3: PODCAST AI (SEMUA BAB + FORMULA KATEX BERSIH) -->
+    <!-- VIEW 3: PODCAST AI -->
     <section id="view-podcast" class="hidden max-w-4xl mx-auto">
       <div class="rounded-3xl bg-nova-panel border border-nova-border p-6 space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div>
             <h2 class="text-2xl font-extrabold text-white">🎙️ Podcast Topik AI (Aina &amp; Hakim)</h2>
-            <p class="text-xs text-slate-300">Meliputi <strong>semua bab</strong> yang dimuat naik dengan formula <strong>KaTeX bersih</strong> (tiada <code>$$$$</code>). Suara natural: <strong>Aina</strong> (<code>Aoede</code>) &amp; <strong>Hakim</strong> (<code>Puck</code>).</p>
+            <p class="text-xs text-slate-300">Meliputi <strong>semua bab</strong> dalam <strong>bahasa asal nota</strong> (auto-detect) dengan formula <strong>KaTeX bersih</strong>.</p>
           </div>
           <button onclick="generatePodcastEpisode()" id="btn-gen-podcast" class="px-5 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm">🎧 Jana Skrip &amp; Audio Podcast</button>
         </div>
@@ -550,8 +553,9 @@
 
   <!-- APPLICATION JAVASCRIPT ENGINE -->
   <script>
-    const STORAGE_KEY = 'ilmunova_ipg_ipt_courses_v3_7';
+    const STORAGE_KEY = 'ilmunova_ipg_ipt_courses_v3_8';
     const LEGACY_STORAGE_KEYS = [
+      'ilmunova_ipg_ipt_courses_v3_7',
       'ilmunova_ipg_ipt_courses_v3_6',
       'ilmunova_ipg_ipt_courses_v3_5',
       'ilmunova_ipg_ipt_courses_v3_4',
@@ -565,10 +569,31 @@
       navigator.storage.persist().catch(() => {});
     }
 
-    const PRESERVE_LANG_RULE = `CRITICAL LANGUAGE RULE (MANDATORY):
-- ALWAYS preserve the EXACT ORIGINAL LANGUAGE of the uploaded/provided course notes.
-- If the notes are in ENGLISH, your ENTIRE output MUST be in ENGLISH (do NOT translate to Bahasa Melayu).
-- If the notes are in BAHASA MELAYU, your ENTIRE output MUST be in BAHASA MELAYU.`;
+    // PENGESAN BAHASA AUTOMATIK BERDASARKAN NOTA PENGGUNA
+    function detectNotesLanguage(course) {
+      const c = course || getActiveCourse();
+      const text = ((c?.mdSources || []).map(s => s.content || '').join(' ')).toLowerCase();
+      if (!text.trim()) return { code: 'en', label: 'ENGLISH (Auto)', speechLang: 'en-US' };
+      const enWords = (text.match(/\b(the|and|for|that|with|this|from|are|is|will|which|chapter|overview|learning|analysis|function|equation|data|model|study|between|using|effect)\b/g) || []).length;
+      const msWords = (text.match(/\b(yang|dan|dalam|untuk|adalah|dengan|pada|ini|itu|oleh|sebagai|atau|bahawa|bab|nota|kefahaman|pembelajaran|analisis|fungsi|formula|contoh|soalan|pelajar)\b/g) || []).length;
+      if (msWords > enWords) return { code: 'ms', label: 'BAHASA MELAYU', speechLang: 'ms-MY' };
+      return { code: 'en', label: 'ENGLISH', speechLang: 'en-US' };
+    }
+
+    function updateDetectedLangBadge() {
+      const badge = document.getElementById('detected-lang-badge');
+      if (!badge) return;
+      const lang = detectNotesLanguage();
+      badge.textContent = `🌐 ${lang.label}`;
+    }
+
+    function getStrictLangRule() {
+      const lang = detectNotesLanguage();
+      return `CRITICAL STRICT LANGUAGE LOCK (ZERO TOLERANCE):
+- The uploaded course notes are in **${lang.label}**.
+- You MUST write 100% of your ENTIRE response in **${lang.label}**.
+- NEVER translate to another language. Every single heading, explanation, quiz question, flashcard, mind map, viva question, tutor reply, and podcast line MUST match **${lang.label}** strictly.`;
+    }
 
     const FORMULA_SYSTEM_RULE = `CRITICAL FORMULA FORMATTING RULE (KATEX / LATEX ONLY):
 - For ALL formulas in Mathematics, Physics, Engineering, Electrical, Electronics, Medicine (Medic/Clinical/Pharmacology), Statistics & SPSS:
@@ -655,7 +680,7 @@
     const TEN_STEPS = [
       { id: 'guided',     num: '01', icon: '📖', title: 'Pelajaran Berpandu',             desc: '1 Nota = 1 Bab lengkap + KaTeX' },
       { id: 'mindmap',    num: '02', icon: '🧠', title: 'Bina Peta Minda',                desc: 'Visual SVG Multi-Colour (Tiada tindih)' },
-      { id: 'podcast',    num: '03', icon: '🎙️', title: 'Podcast Topik',                  desc: 'Semua bab + Formula KaTeX bersih' },
+      { id: 'podcast',    num: '03', icon: '🎙️', title: 'Podcast Topik',                  desc: 'Semua bab + Bahasa asal nota + KaTeX' },
       { id: 'flashcards', num: '04', icon: '🃏', title: 'Kad Imbas',                      desc: 'Min. 12 kad C3–C5 (ulang tanpa had)' },
       { id: 'quiz',       num: '05', icon: '📝', title: 'Kuiz',                           desc: '20 soalan objektif C3–C5 (ulang tanpa had)' },
       { id: 'smarttext',  num: '06', icon: '✨', title: 'Pelajaran Teks Pintar',          desc: 'Min. 12 soalan subjektif C3–C5' },
@@ -667,23 +692,23 @@
       { id: 'examtips',   num: '12', icon: '🤲', title: 'Tip Hari Peperiksaan',           desc: 'Doa ibu bapa & bank dalil sahih' }
     ];
 
-    const SAMPLE_STEM_NOTE = `# Contoh Formula Sebenar: Matematik, Fizik, Elektrik, Elektronik, Medic & SPSS
+    const SAMPLE_STEM_NOTE = `# Sample Formulas: Mathematics, Physics, Electrical, Medicine & SPSS
 
-## 1. Matematik & Kalkulus
+## 1. Mathematics & Calculus
 $$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}, \\qquad \\int_a^b f(x)\\,dx = F(b) - F(a)$$
 
-## 2. Fizik, Kejuruteraan, Elektrik & Elektronik
-- Hukum Newton Kedua & Tenaga Kinetik: $F = ma$, $E_k = \\frac{1}{2}mv^2$
-- Hukum Ohm & Kuasa Elektrik: $V = IR$, $P = VI = I^2R = \\frac{V^2}{R}$
-- Impedans Litar RLC Siri:
+## 2. Physics, Engineering, Electrical & Electronics
+- Newton's Second Law & Kinetic Energy: $F = ma$, $E_k = \\frac{1}{2}mv^2$
+- Ohm's Law & Electrical Power: $V = IR$, $P = VI = I^2R = \\frac{V^2}{R}$
+- Series RLC Impedance:
 $$Z = \\sqrt{R^2 + \\left(X_L - X_C\\right)^2}, \\qquad X_L = 2\\pi f L, \\quad X_C = \\frac{1}{2\\pi f C}$$
 
-## 3. Perubatan (Medic & Farmakologi Klinikal)
-- Dos Ubat / Isipadu Infusi: $\\text{Kadar Titisan (gtt/min)} = \\frac{\\text{Isipadu (mL)} \\times \\text{Faktor Titisan}}{\\text{Masa (min)}}$
-- Indeks Jisim Tubuh (BMI) & Kelegaan Kreatinin (Cockcroft–Gault):
-$$\\text{BMI} = \\frac{\\text{Berat (kg)}}{\\text{Tinggi (m)}^2}, \\qquad \\text{CrCl} = \\frac{(140 - \\text{Umur}) \\times \\text{Berat (kg)}}{72 \\times \\text{SCr (mg/dL)}}$$
+## 3. Medicine & Clinical Pharmacology
+- IV Drip Rate: $\\text{Drip Rate (gtt/min)} = \\frac{\\text{Volume (mL)} \\times \\text{Drop Factor}}{\\text{Time (min)}}$
+- BMI & Creatinine Clearance (Cockcroft–Gault):
+$$\\text{BMI} = \\frac{\\text{Weight (kg)}}{\\text{Height (m)}^2}, \\qquad \\text{CrCl} = \\frac{(140 - \\text{Age}) \\times \\text{Weight (kg)}}{72 \\times \\text{SCr (mg/dL)}}$$
 
-## 4. Statistik & SPSS
+## 4. Statistics & SPSS
 $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\frac{\\bar{x} - \\mu_0}{s / \\sqrt{n}}, \\qquad \\chi^2 = \\sum \\frac{(O - E)^2}{E}$$`;
 
     const state = {
@@ -715,7 +740,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     function saveCoursesToStorage() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          version: 3.7,
+          version: 3.8,
           persistent: true,
           savedAt: new Date().toISOString(),
           activeCourseId: state.activeCourseId,
@@ -761,7 +786,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
 
     function exportAllCoursesBackup() {
       if (!state.courses.length) return showToast('Tiada kursus untuk disandarkan.', 'info');
-      const payload = { app: 'IlmuNova AI', version: '3.7', exportedAt: new Date().toISOString(), studentNickname: state.studentNickname, xp: state.xp, activeCourseId: state.activeCourseId, courses: state.courses };
+      const payload = { app: 'IlmuNova AI', version: '3.8', exportedAt: new Date().toISOString(), studentNickname: state.studentNickname, xp: state.xp, activeCourseId: state.activeCourseId, courses: state.courses };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `ilmunova-backup-${new Date().toISOString().split('T')[0]}.json`; a.click(); URL.revokeObjectURL(a.href);
       showToast('Fail sandaran kursus (.json) berjaya dimuat turun!', 'success');
@@ -802,13 +827,13 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     function syncUIFromActiveCourse() {
       const c = getActiveCourse(); document.getElementById('student-nickname').value = state.studentNickname || '';
       const emptyEl = document.getElementById('empty-semester-state'); const prepEl = document.getElementById('view-examprep');
-      if (!c) { if (emptyEl && state.activeView === 'examprep') emptyEl.classList.remove('hidden'); if (prepEl) prepEl.classList.add('hidden'); renderSemesterCoursesBar(); updateMasteryUI(); return; }
+      if (!c) { if (emptyEl && state.activeView === 'examprep') emptyEl.classList.remove('hidden'); if (prepEl) prepEl.classList.add('hidden'); renderSemesterCoursesBar(); updateMasteryUI(); updateDetectedLangBadge(); return; }
       if (emptyEl) emptyEl.classList.add('hidden'); if (prepEl && state.activeView === 'examprep') prepEl.classList.remove('hidden');
       document.getElementById('active-course-pill').textContent = `KURSUS AKTIF: ${c.code}`;
       document.getElementById('exam-subject').value = c.subjectTitle; document.getElementById('exam-date').value = c.examDate;
       document.getElementById('exam-format').value = c.examFormat || 'Campuran (Objektif, Struktur & Esei)';
       document.getElementById('md-synthesis-mode').value = c.synthesisMode || 'separate';
-      renderMarkdownSourcesList(); updateMaterialCount();
+      renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge();
       if (c.topics?.length) document.getElementById('plan-topics-list').innerHTML = c.topics.map(t => `<span class="px-2.5 py-1 rounded-lg bg-nova-card border border-nova-border text-xs text-amber-300">📌 ${escapeHtml(t)}</span>`).join('');
       const st = TEN_STEPS.find(s => s.id === state.activeStepId) || TEN_STEPS[0];
       document.getElementById('ws-step-badge').textContent = `LANGKAH ${st.num}`;
@@ -838,7 +863,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     async function testAiConnection() { const box = document.getElementById('ai-test-status-box'); box.classList.remove('hidden'); box.textContent = '⏳ Menguji...'; try { const r = await sendRawGeminiRequest(document.getElementById('ai-model-select').value, document.getElementById('ai-api-key-input').value.trim(), { contents: [{ role: 'user', parts: [{ text: 'Balas: SEDIA' }] }] }); box.textContent = `✅ Berjaya: ${r}`; } catch (e) { box.textContent = `❌ Gagal: ${e.message}`; } }
     async function tryAllLiteModels() { const box = document.getElementById('ai-test-status-box'); box.classList.remove('hidden'); box.textContent = '⏳ Mencuba...'; for (const m of ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview']) { try { await sendRawGeminiRequest(m, document.getElementById('ai-api-key-input').value.trim(), { contents: [{ role: 'user', parts: [{ text: 'OK' }] }] }); document.getElementById('ai-model-select').value = m; box.textContent = `✅ Aktif: ${m}`; return; } catch (_) {} } box.textContent = '❌ Gagal.'; }
     async function callGemini(parts, { systemInstruction = '', jsonSchema = null } = {}) {
-      const combinedSys = [PRESERVE_LANG_RULE, FORMULA_SYSTEM_RULE, systemInstruction].filter(Boolean).join('\n\n');
+      const combinedSys = [getStrictLangRule(), FORMULA_SYSTEM_RULE, systemInstruction].filter(Boolean).join('\n\n');
       const payload = { contents: [{ role: 'user', parts }], systemInstruction: { parts: [{ text: combinedSys }] } };
       if (jsonSchema) payload.generationConfig = { responseMimeType: 'application/json', responseSchema: jsonSchema };
       const model = aiConfig.engine === 'gemini_auto' && !aiConfig.apiKey ? 'gemini-3-flash-preview' : (aiConfig.model || 'gemini-3.5-flash-lite');
@@ -873,7 +898,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
 
     function extractMarkdownHeading(md, fallback) { const m = String(md || '').match(/^#{1,3}\s+(.+)$/m); return m && m[1] ? m[1].trim() : fallback.replace(/\.(md|markdown|txt)$/i, ''); }
     function renderMarkdownSourcesList() { const c = getActiveCourse(); const list = document.getElementById('md-sources-list'); const sources = c ? (c.mdSources || []) : []; document.getElementById('md-source-count').textContent = sources.length; document.getElementById('md-chapter-count').textContent = sources.length; if (!sources.length) { list.innerHTML = `<div class="text-xs text-slate-400 italic py-1">Tiada fail nota dimuat naik lagi.</div>`; return; } list.innerHTML = sources.map((s, i) => `<div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-nova-card border border-nova-border text-xs"><span class="truncate"><strong class="text-amber-300 font-mono mr-2">BAB ${i + 1}</strong>${escapeHtml(s.heading || s.fileName)}</span><button onclick="removeMarkdownSource('${s.id}')" class="text-rose-300 font-bold">✕</button></div>`).join(''); }
-    function removeMarkdownSource(id) { const c = getActiveCourse(); if (!c) return; c.mdSources = c.mdSources.filter(s => s.id !== id); saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); }
+    function removeMarkdownSource(id) { const c = getActiveCourse(); if (!c) return; c.mdSources = c.mdSources.filter(s => s.id !== id); saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge(); }
 
     async function enrichNotesWithAI() {
       const c = getActiveCourse(); if (!c) return; const sources = c.mdSources || [];
@@ -883,27 +908,27 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       try {
         for (let i = 0; i < sources.length; i++) {
           const src = sources[i];
-          const enrichedMd = await callGemini([{ text: `Enhance and verify this note (preserve exact original language, format all STEM/Medic/Statistics/SPSS formulas in clean KaTeX LaTeX $...$ or $$...$$, include APA 7 references 2020–2026):\n\n${src.content.slice(0, 9500)}` }]);
+          const enrichedMd = await callGemini([{ text: `Enhance and verify this note (strictly preserve original language, format all STEM/Medic/Statistics/SPSS formulas in clean KaTeX LaTeX $...$ or $$...$$, include APA 7 references 2020–2026):\n\n${src.content.slice(0, 9500)}` }]);
           src.content = sanitizeAndFormatMath(enrichedMd);
           src.heading = extractMarkdownHeading(src.content, src.fileName);
         }
-        saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount();
+        saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge();
         showToast('Nota ditambah baik & formula disahkan!', 'success');
       } catch (err) { showToast(err.message, 'error'); } finally { if (btn) btn.disabled = false; if (sp) sp.classList.add('hidden'); }
     }
 
-    async function handleMaterialUpload(ev) { const c = getActiveCourse(); if (!c) return; for (const file of Array.from(ev.target.files || [])) { const text = (await file.text()).trim(); if (!text) continue; c.mdSources.push({ id: 'md_' + Date.now() + Math.random().toString(36).slice(2, 5), fileName: file.name, heading: extractMarkdownHeading(text, file.name), content: text }); } saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); showToast('Nota ditambah!', 'success'); ev.target.value = ''; }
+    async function handleMaterialUpload(ev) { const c = getActiveCourse(); if (!c) return; for (const file of Array.from(ev.target.files || [])) { const text = (await file.text()).trim(); if (!text) continue; c.mdSources.push({ id: 'md_' + Date.now() + Math.random().toString(36).slice(2, 5), fileName: file.name, heading: extractMarkdownHeading(text, file.name), content: text }); } saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge(); showToast('Nota ditambah!', 'success'); ev.target.value = ''; }
     function loadSampleNotes() {
       const c = getActiveCourse(); if (!c) return;
-      c.mdSources.push({ id: 'md_' + Date.now(), fileName: 'Contoh_Formula_STEM_Medic_SPSS.md', heading: 'Formula Matematik, Fizik, Elektrik, Medic & SPSS', content: SAMPLE_STEM_NOTE });
-      c.stepCache.guided = { chapters: [{ index: 1, title: 'Formula Matematik, Fizik, Elektrik, Medic & SPSS', contentMd: SAMPLE_STEM_NOTE }] };
+      c.mdSources.push({ id: 'md_' + Date.now(), fileName: 'Sample_Formulas_STEM_Medic_SPSS.md', heading: 'Sample Formulas: Math, Physics, Electrical, Medic & SPSS', content: SAMPLE_STEM_NOTE });
+      c.stepCache.guided = { chapters: [{ index: 1, title: 'Sample Formulas: Math, Physics, Electrical, Medic & SPSS', contentMd: SAMPLE_STEM_NOTE }] };
       state.activeChapterIdx = 0;
-      saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount();
+      saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge();
       selectStudyStep('guided', false);
-      showToast('Contoh Formula STEM/Medic/SPSS dimuatkan!', 'success');
+      showToast('Sample formulas loaded (ENGLISH locked)!', 'success');
     }
     function updateMaterialCount() { const c = getActiveCourse(); const src = c ? (c.mdSources || []) : []; const total = src.reduce((a, s) => a + (s.content?.length || 0), 0); document.getElementById('material-char-count').textContent = `${total.toLocaleString()} aksara daripada ${src.length} fail Markdown (.md)`; }
-    function getMaterialContext() { const c = getActiveCourse(); const src = c ? (c.mdSources || []) : []; if (!src.length) return `Kursus: ${c ? c.subjectTitle : 'IPG/IPT'}`; return `Kursus: ${c.subjectTitle}\n\n` + src.map((s, i) => `=== BAB ${i + 1}: ${s.heading || s.fileName} ===\n${s.content}`).join('\n\n'); }
+    function getMaterialContext() { const c = getActiveCourse(); const src = c ? (c.mdSources || []) : []; if (!src.length) return `Course: ${c ? c.subjectTitle : 'IPG/IPT'}`; return `Course: ${c.subjectTitle}\n\n` + src.map((s, i) => `=== CHAPTER ${i + 1}: ${s.heading || s.fileName} ===\n${s.content}`).join('\n\n'); }
 
     // SARIMD ENGINE
     if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -921,7 +946,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
             conv = 'PdfConverter';
             const pdf = await pdfjsLib.getDocument({ data: buf.slice(0) }).promise;
             const pages = [];
-            for (let p = 1; p <= pdf.numPages; p++) { const tc = await (await pdf.getPage(p)).getTextContent(); pages.push(`## Halaman ${p}\n\n` + tc.items.map(i => i.str).join(' ')); }
+            for (let p = 1; p <= pdf.numPages; p++) { const tc = await (await pdf.getPage(p)).getTextContent(); pages.push(`## Page ${p}\n\n` + tc.items.map(i => i.str).join(' ')); }
             md = `# ${file.name}\n\n` + pages.join('\n\n');
           } else if (ext === 'docx' && window.mammoth) {
             conv = 'DocxConverter';
@@ -941,7 +966,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
         document.getElementById('sarimd-markdown-output').value = active.markdown;
         document.getElementById('sarimd-stat-converter').textContent = active.converterName;
         document.getElementById('sarimd-stat-tokens').textContent = `~${active.tokens} token`;
-        saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount();
+        saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge();
         showToast('Fail ditukar ke Markdown & disimpan kekal!', 'success');
       }
     }
@@ -956,7 +981,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     }
     function copySariMDOutput() { const ta = document.getElementById('sarimd-markdown-output'); ta.select(); document.execCommand('copy'); showToast('Markdown disalin!', 'success'); }
     function downloadSariMDFile() { const blob = new Blob([document.getElementById('sarimd-markdown-output').value], { type: 'text/markdown' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'ilmunova.md'; a.click(); }
-    function addCurrentSariMDToCourse() { const c = getActiveCourse(); const md = sanitizeAndFormatMath(document.getElementById('sarimd-markdown-output').value.trim()); if (!c || !md) return; c.mdSources.push({ id: 'md_' + Date.now(), fileName: 'SariMD.md', heading: extractMarkdownHeading(md, 'SariMD'), content: md }); saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); showToast('Dimasukkan ke senarai Bahan!', 'success'); }
+    function addCurrentSariMDToCourse() { const c = getActiveCourse(); const md = sanitizeAndFormatMath(document.getElementById('sarimd-markdown-output').value.trim()); if (!c || !md) return; c.mdSources.push({ id: 'md_' + Date.now(), fileName: 'SariMD.md', heading: extractMarkdownHeading(md, 'SariMD'), content: md }); saveCoursesToStorage(); renderMarkdownSourcesList(); updateMaterialCount(); updateDetectedLangBadge(); showToast('Dimasukkan ke senarai Bahan!', 'success'); }
 
     // 12-STEP GRID
     function renderTenStepsGrid() {
@@ -982,7 +1007,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
         </button>`;
       }).join('');
     }
-    async function buildStudyPlanAI() { const c = getActiveCourse(); if (!c) return; const sp = document.getElementById('plan-spinner'); sp.classList.remove('hidden'); try { const res = await callGemini([{ text: `List 5 core topics (in the EXACT SAME language as the notes) for "${c.subjectTitle}":\n\n${getMaterialContext().slice(0, 8000)}` }], { jsonSchema: { type: 'OBJECT', properties: { topics: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['topics'] } }); c.topics = res.topics || []; saveCoursesToStorage(); document.getElementById('plan-topics-list').innerHTML = c.topics.map(t => `<span class="px-2.5 py-1 rounded-lg bg-nova-card border border-nova-border text-xs text-amber-300">📌 ${escapeHtml(t)}</span>`).join(''); showToast('Pelan Belajar 12-Langkah siap!', 'success'); } catch (e) { showToast(e.message, 'error'); } finally { sp.classList.add('hidden'); } }
+    async function buildStudyPlanAI() { const c = getActiveCourse(); if (!c) return; const sp = document.getElementById('plan-spinner'); sp.classList.remove('hidden'); try { const lang = detectNotesLanguage(c); const res = await callGemini([{ text: `List 5 core topics STRICTLY IN ${lang.label} for "${c.subjectTitle}":\n\n${getMaterialContext().slice(0, 8000)}` }], { jsonSchema: { type: 'OBJECT', properties: { topics: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['topics'] } }); c.topics = res.topics || []; saveCoursesToStorage(); document.getElementById('plan-topics-list').innerHTML = c.topics.map(t => `<span class="px-2.5 py-1 rounded-lg bg-nova-card border border-nova-border text-xs text-amber-300">📌 ${escapeHtml(t)}</span>`).join(''); showToast('Pelan Belajar 12-Langkah siap!', 'success'); } catch (e) { showToast(e.message, 'error'); } finally { sp.classList.add('hidden'); } }
     function selectStudyStep(stepId, autoGen = false) {
       if (stepId === 'podcast') return switchMainView('podcast');
       const c = getActiveCourse(); state.activeStepId = stepId;
@@ -1017,10 +1042,11 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
 
     async function runActiveStepGenerator(forceRegen = false) {
       const c = getActiveCourse(); if (!c) return;
+      const lang = detectNotesLanguage(c);
       const stepId = state.activeStepId; const body = document.getElementById('ws-body'); const sp = document.getElementById('ws-spinner'); sp.classList.remove('hidden');
       c.stepRounds = c.stepRounds || {};
       const nextRound = (c.stepRounds[stepId] || 0) + 1;
-      const diversitySeed = `\n\nCRITICAL UNLIMITED REVISION RULE (ROUND / SET #${nextRound}, SEED ${Date.now()}):\n- Generate a FRESH, CREATIVE, and CRITICALLY DIVERSE set of questions/content.\n- Vary real-world scenarios, case studies, analytical angles, and problem-solving contexts.`;
+      const diversitySeed = `\n\nCRITICAL UNLIMITED REVISION RULE (ROUND / SET #${nextRound}, SEED ${Date.now()}):\n- Generate a FRESH, CREATIVE, and CRITICALLY DIVERSE set of questions/content.\n- Output language MUST be strictly **${lang.label}**.`;
 
       try {
         if (stepId === 'guided') {
@@ -1029,7 +1055,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
           const chapters = [];
           for (let i = 0; i < sources.length; i++) {
             const s = sources[i];
-            try { const md = await callGemini([{ text: `Organize this note into Chapter ${i + 1}: ${s.heading || s.fileName} completely (preserve ALL formulas in clean KaTeX LaTeX $...$ or $$...$$):\n\n${s.content}` }]); chapters.push({ index: i + 1, title: s.heading || s.fileName, contentMd: sanitizeAndFormatMath(md) }); }
+            try { const md = await callGemini([{ text: `Organize this note into Chapter ${i + 1}: ${s.heading || s.fileName} completely STRICTLY IN ${lang.label} (preserve ALL formulas in clean KaTeX LaTeX $...$ or $$...$$):\n\n${s.content}` }]); chapters.push({ index: i + 1, title: s.heading || s.fileName, contentMd: sanitizeAndFormatMath(md) }); }
             catch (_) { chapters.push({ index: i + 1, title: s.heading || s.fileName, contentMd: sanitizeAndFormatMath(s.content) }); }
           }
           c.stepCache.guided = { chapters }; c.stepRounds.guided = nextRound; state.activeChapterIdx = 0; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('guided'); markStepDone('guided'); return;
@@ -1038,15 +1064,15 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
           const sources = c.mdSources || [];
           const targets = sources.length ? sources.map((s, i) => `CHAPTER ${i + 1}: ${s.heading || s.fileName}`).join('\n') : (c.topics?.join('\n') || c.subjectTitle);
           const schema = { type: 'OBJECT', properties: { mindmaps: { type: 'ARRAY', items: { type: 'OBJECT', properties: { topicTitle: { type: 'STRING' }, summary: { type: 'STRING' }, branches: { type: 'ARRAY', items: { type: 'OBJECT', properties: { label: { type: 'STRING' }, items: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['label', 'items'] } } }, required: ['topicTitle', 'summary', 'branches'] } } }, required: ['mindmaps'] };
-          const res = await callGemini([{ text: `Create 1 creative mind map per chapter/note (in the EXACT SAME language as the notes).${diversitySeed}\n\n${targets}\n\n${getMaterialContext()}` }], { jsonSchema: schema });
+          const res = await callGemini([{ text: `Create 1 creative mind map per chapter/note STRICTLY IN ${lang.label}.${diversitySeed}\n\n${targets}\n\n${getMaterialContext()}` }], { jsonSchema: schema });
           c.stepCache.mindmap = { mindmaps: res.mindmaps || [] }; c.stepRounds.mindmap = nextRound; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('mindmap'); markStepDone('mindmap'); return;
         }
         if (stepId === 'flashcards') {
-          const res = await callGemini([{ text: `Generate EXACTLY 12 subjective flashcards (4 C3, 5 C4, 3 C5) in the EXACT SAME language as the notes, with short bullet-point answers (backPoints) and clean KaTeX LaTeX formulas ($...$).${diversitySeed}\n\n${getMaterialContext()}` }], { jsonSchema: { type: 'OBJECT', properties: { cards: { type: 'ARRAY', items: { type: 'OBJECT', properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, front: { type: 'STRING' }, backPoints: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['level', 'front', 'backPoints'] } } }, required: ['cards'] } });
+          const res = await callGemini([{ text: `Generate EXACTLY 12 subjective flashcards (4 C3, 5 C4, 3 C5) STRICTLY IN ${lang.label}, with short bullet-point answers (backPoints) and clean KaTeX LaTeX formulas ($...$).${diversitySeed}\n\n${getMaterialContext()}` }], { jsonSchema: { type: 'OBJECT', properties: { cards: { type: 'ARRAY', items: { type: 'OBJECT', properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, front: { type: 'STRING' }, backPoints: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['level', 'front', 'backPoints'] } } }, required: ['cards'] } });
           c.stepCache.flashcards = { cards: res.cards || [], idx: 0 }; c.stepRounds.flashcards = nextRound; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('flashcards'); markStepDone('flashcards'); return;
         }
         if (stepId === 'quiz') {
-          const res = await callGemini([{ text: `Generate EXACTLY 20 MCQs at Bloom's C3–C5 (6 C3, 10 C4 majority, 4 C5) in the EXACT SAME language as the notes. Use clean KaTeX LaTeX ($...$) for all formulas.${diversitySeed}\n\n${getMaterialContext()}` }], { jsonSchema: { type: 'OBJECT', properties: { questions: { type: 'ARRAY', items: { type: 'OBJECT', properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, q: { type: 'STRING' }, options: { type: 'ARRAY', items: { type: 'STRING' } }, correctIndex: { type: 'INTEGER' }, explanation: { type: 'STRING' } }, required: ['level', 'q', 'options', 'correctIndex', 'explanation'] } } }, required: ['questions'] } });
+          const res = await callGemini([{ text: `Generate EXACTLY 20 MCQs at Bloom's C3–C5 (6 C3, 10 C4 majority, 4 C5) STRICTLY IN ${lang.label}. Use clean KaTeX LaTeX ($...$) for all formulas.${diversitySeed}\n\n${getMaterialContext()}` }], { jsonSchema: { type: 'OBJECT', properties: { questions: { type: 'ARRAY', items: { type: 'OBJECT', properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, q: { type: 'STRING' }, options: { type: 'ARRAY', items: { type: 'STRING' } }, correctIndex: { type: 'INTEGER' }, explanation: { type: 'STRING' } }, required: ['level', 'q', 'options', 'correctIndex', 'explanation'] } } }, required: ['questions'] } });
           c.stepCache.quiz = { questions: res.questions || [], answers: {} }; c.stepRounds.quiz = nextRound; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('quiz'); markStepDone('quiz'); return;
         }
         if (stepId === 'examtips') {
@@ -1056,15 +1082,15 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
           c.stepRounds.examtips = nextRound; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('examtips'); markStepDone('examtips'); return;
         }
         if (stepId === 'oral') {
-          body.innerHTML = `<div class="py-12 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Menyediakan Set #${nextRound}: 12 soalan Peperiksaan Lisan / Viva (Aras C3–C5)...</p></div>`;
+          body.innerHTML = `<div class="py-12 text-center space-y-3"><div class="w-10 h-10 border-4 border-amber-500/30 border-t-amber-400 rounded-full animate-spin mx-auto"></div><p class="text-sm font-bold text-amber-300">Generating Set #${nextRound}: 12 Viva questions (${lang.label})...</p></div>`;
           const res = await callGemini(
-            [{ text: `Generate EXACTLY 12 oral examination / viva questions at Bloom's levels C3–C5 (4 C3, 5 C4, 3 C5) in the EXACT SAME language as the notes.${diversitySeed}\n\n${getMaterialContext()}` }],
+            [{ text: `Generate EXACTLY 12 oral examination / viva questions at Bloom's levels C3–C5 (4 C3, 5 C4, 3 C5) STRICTLY IN ${lang.label}.${diversitySeed}\n\n${getMaterialContext()}` }],
             { jsonSchema: { type: 'OBJECT', properties: { questions: { type: 'ARRAY', items: { type: 'OBJECT', properties: { level: { type: 'STRING', enum: ['C3', 'C4', 'C5'] }, q: { type: 'STRING' } }, required: ['level', 'q'] } } }, required: ['questions'] } }
           );
           c.stepCache.oral = { questions: res.questions || [], idx: 0, feedbacks: {} }; c.stepRounds.oral = nextRound;
           saveCoursesToStorage(); updateRoundBadge(); renderCachedStep('oral'); markStepDone('oral'); return;
         }
-        const md = await callGemini([{ text: `Generate content for step "${stepId}" (min. 12 subjective questions C3–C5 if applicable, clean KaTeX LaTeX $...$/$$...$$ for all formulas).${diversitySeed}\n\n${getMaterialContext()}` }]);
+        const md = await callGemini([{ text: `Generate content for step "${stepId}" (min. 12 subjective questions C3–C5 if applicable, clean KaTeX LaTeX $...$/$$...$$ for all formulas) STRICTLY IN ${lang.label}.${diversitySeed}\n\n${getMaterialContext()}` }]);
         c.stepCache[stepId] = sanitizeAndFormatMath(md); c.stepRounds[stepId] = nextRound; saveCoursesToStorage(); updateRoundBadge(); renderCachedStep(stepId); markStepDone(stepId);
       } catch (e) { body.innerHTML = `<div class="p-4 rounded-2xl bg-rose-950/40 border border-rose-500/40 text-sm text-rose-200">Ralat: ${escapeHtml(e.message)}</div>`; }
       finally { sp.classList.add('hidden'); }
@@ -1077,7 +1103,7 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       window.speechSynthesis.cancel();
       const langSel = document.getElementById('oral-voice-lang');
       const u = new SpeechSynthesisUtterance(cleanScriptForTTS(text));
-      u.lang = langSel ? langSel.value : 'ms-MY'; u.rate = 0.96;
+      u.lang = langSel ? langSel.value : detectNotesLanguage().speechLang; u.rate = 0.96;
       window.speechSynthesis.speak(u);
     }
     function toggleOralMicRecording() {
@@ -1086,11 +1112,11 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const btn = document.getElementById('btn-oral-mic'); const statusEl = document.getElementById('oral-mic-status'); const ta = document.getElementById('oral-answer-input');
       if (oralIsRecording && oralRecInstance) { try { oralRecInstance.stop(); } catch (_) {} oralIsRecording = false; if (btn) btn.innerHTML = '🎤 Jawab Dengan Suara'; if (statusEl) statusEl.textContent = 'Rakaman dihentikan.'; return; }
       oralRecInstance = new SR(); const langSel = document.getElementById('oral-voice-lang');
-      oralRecInstance.lang = langSel ? langSel.value : 'ms-MY'; oralRecInstance.continuous = true; oralRecInstance.interimResults = true;
-      oralIsRecording = true; if (btn) btn.innerHTML = '⏹ Henti Rakaman'; if (statusEl) statusEl.textContent = '🔴 Sedang mendengar suara anda... Sila bercakap.';
+      oralRecInstance.lang = langSel ? langSel.value : detectNotesLanguage().speechLang; oralRecInstance.continuous = true; oralRecInstance.interimResults = true;
+      oralIsRecording = true; if (btn) btn.innerHTML = '⏹ Henti Rakaman'; if (statusEl) statusEl.textContent = '🔴 Listening... Please speak.';
       let finalTranscript = ta ? (ta.value.trim() ? ta.value.trim() + ' ' : '') : '';
       oralRecInstance.onresult = (event) => { let interim = ''; for (let i = event.resultIndex; i < event.results.length; i++) { if (event.results[i].isFinal) finalTranscript += event.results[i][0].transcript + ' '; else interim += event.results[i][0].transcript; } if (ta) ta.value = (finalTranscript + interim).trim(); };
-      oralRecInstance.onerror = (err) => { oralIsRecording = false; if (btn) btn.innerHTML = '🎤 Jawab Dengan Suara'; if (statusEl) statusEl.textContent = 'Ralat mikrofon: ' + (err.error || 'tidak dapat dicapai'); };
+      oralRecInstance.onerror = (err) => { oralIsRecording = false; if (btn) btn.innerHTML = '🎤 Jawab Dengan Suara'; if (statusEl) statusEl.textContent = 'Mic error: ' + (err.error || 'unavailable'); };
       oralRecInstance.onend = () => { oralIsRecording = false; if (btn) btn.innerHTML = '🎤 Jawab Dengan Suara'; };
       oralRecInstance.start();
     }
@@ -1099,20 +1125,21 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       const d = c.stepCache.oral; if (oralIsRecording && oralRecInstance) { try { oralRecInstance.stop(); } catch (_) {} oralIsRecording = false; }
       d.idx = (d.idx + delta + d.questions.length) % d.questions.length; saveCoursesToStorage(); renderCachedStep('oral');
     }
-    async function gradeOralAnswerV37() {
+    async function gradeOralAnswerV38() {
       const c = getActiveCourse(); if (!c || !c.stepCache?.oral?.questions?.length) return;
+      const lang = detectNotesLanguage(c);
       const d = c.stepCache.oral; const idx = d.idx || 0; const item = d.questions[idx];
       const ta = document.getElementById('oral-answer-input'); const ans = ta ? ta.value.trim() : '';
       if (!ans) return showToast('Sila jawab menggunakan suara atau taip jawapan dahulu.', 'error');
       const btn = document.getElementById('btn-grade-oral'); const fb = document.getElementById('oral-feedback-box');
-      if (btn) { btn.disabled = true; btn.textContent = '⏳ AI sedang menganalisis & menilai jawapan...'; }
+      if (btn) { btn.disabled = true; btn.textContent = '⏳ Evaluating...'; }
       try {
-        const evalMd = await callGemini([{ text: `You are a university viva examiner. Evaluate the student's spoken answer in the EXACT SAME language as the question/notes:\n- Question [${item.level || 'C4'}]: "${item.q}"\n- Student's Spoken Answer: "${ans}"\n\nProvide: 1. Markah (/10), 2. Kekuatan, 3. Jurang & Penambahbaikan, 4. Contoh Jawapan Cemerlang.\n\n${getMaterialContext()}` }]);
+        const evalMd = await callGemini([{ text: `You are a university viva examiner. Evaluate the student's spoken answer STRICTLY IN ${lang.label}:\n- Question [${item.level || 'C4'}]: "${item.q}"\n- Student's Spoken Answer: "${ans}"\n\nProvide: 1. Score (/10), 2. Strengths, 3. Gaps & Improvements, 4. Model Answer.\n\n${getMaterialContext()}` }]);
         d.feedbacks = d.feedbacks || {}; d.feedbacks[idx] = { ans, evalMd: sanitizeAndFormatMath(evalMd) };
         addXP(15); saveCoursesToStorage();
         if (fb) { fb.classList.remove('hidden'); fb.innerHTML = `<div class="prose-nova">${renderMarkdownSafe(d.feedbacks[idx].evalMd)}</div>`; renderMathInElementSafe(fb); }
-        showToast('Jawapan lisan berjaya dinilai! (+15 XP)', 'success');
-      } catch (e) { showToast('Gagal menilai jawapan: ' + e.message, 'error'); }
+        showToast('Evaluated! (+15 XP)', 'success');
+      } catch (e) { showToast(e.message, 'error'); }
       finally { if (btn) { btn.disabled = false; btn.textContent = '✅ Nilai & Beri Feedback (AI)'; } }
     }
 
@@ -1124,17 +1151,17 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
         renderMathInElementSafe(body); return;
       }
       if (stepId === 'mindmap' && data?.mindmaps?.length) {
-        body.innerHTML = `<div class="space-y-6">${data.mindmaps.map((mm, idx) => `<div class="rounded-3xl bg-nova-bg border border-nova-border p-4 sm:p-5 space-y-3"><h4 class="text-base font-extrabold text-white">Peta Minda ${idx + 1}: ${escapeHtml(mm.topicTitle)}</h4><p class="text-xs text-slate-300">${escapeHtml(mm.summary || '')}</p><div class="overflow-x-auto">${buildCreativeMindMapSVG(mm)}</div></div>`).join('')}</div>`;
+        body.innerHTML = `<div class="space-y-6">${data.mindmaps.map((mm, idx) => `<div class="rounded-3xl bg-nova-bg border border-nova-border p-4 sm:p-5 space-y-3"><h4 class="text-base font-extrabold text-white">Mind Map ${idx + 1}: ${escapeHtml(mm.topicTitle)}</h4><p class="text-xs text-slate-300">${escapeHtml(mm.summary || '')}</p><div class="overflow-x-auto">${buildCreativeMindMapSVG(mm)}</div></div>`).join('')}</div>`;
         return;
       }
       if (stepId === 'flashcards' && data?.cards?.length) {
         const card = data.cards[data.idx || 0];
-        body.innerHTML = `<div class="max-w-xl mx-auto rounded-3xl bg-nova-card border-2 border-amber-500/50 p-6 space-y-4"><div class="text-xs font-mono text-amber-300">KAD ${(data.idx||0)+1}/${data.cards.length} • ${escapeHtml(card.level||'C4')}</div><div class="text-lg font-extrabold text-white">${escapeHtml(sanitizeAndFormatMath(card.front))}</div><ul class="space-y-2 text-sm text-amber-50">${(card.backPoints||[]).map(p=>`<li>• ${escapeHtml(sanitizeAndFormatMath(p))}</li>`).join('')}</ul><div class="flex gap-2 pt-2"><button onclick="const d=getActiveCourse().stepCache.flashcards;d.idx=(d.idx+1)%d.cards.length;renderCachedStep('flashcards')" class="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs">Kad Seterusnya →</button></div></div>`;
+        body.innerHTML = `<div class="max-w-xl mx-auto rounded-3xl bg-nova-card border-2 border-amber-500/50 p-6 space-y-4"><div class="text-xs font-mono text-amber-300">CARD ${(data.idx||0)+1}/${data.cards.length} • ${escapeHtml(card.level||'C4')}</div><div class="text-lg font-extrabold text-white">${escapeHtml(sanitizeAndFormatMath(card.front))}</div><ul class="space-y-2 text-sm text-amber-50">${(card.backPoints||[]).map(p=>`<li>• ${escapeHtml(sanitizeAndFormatMath(p))}</li>`).join('')}</ul><div class="flex gap-2 pt-2"><button onclick="const d=getActiveCourse().stepCache.flashcards;d.idx=(d.idx+1)%d.cards.length;renderCachedStep('flashcards')" class="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs">Next Card →</button></div></div>`;
         renderMathInElementSafe(body); return;
       }
       if (stepId === 'quiz' && data?.questions?.length) {
         const letters = ['A','B','C','D'];
-        body.innerHTML = `<div class="space-y-4">${data.questions.map((q, qi) => { const pk = data.answers?.[qi]; return `<div class="p-4 rounded-2xl bg-nova-bg border border-nova-border space-y-2.5"><div class="text-sm font-bold text-white">S${qi+1} [${escapeHtml(q.level||'C4')}]. ${escapeHtml(sanitizeAndFormatMath(q.q))}</div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${(q.options||[]).map((o,oi)=>`<button ${pk!==undefined?'disabled':`onclick="getActiveCourse().stepCache.quiz.answers[${qi}]=${oi};saveCoursesToStorage();renderCachedStep('quiz')"`} class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${pk!==undefined?(oi===q.correctIndex?'bg-emerald-500/20 border-emerald-400 text-emerald-100 font-bold':oi===pk?'bg-rose-500/20 border-rose-400':'bg-nova-card/50 border-nova-border text-slate-400'):'bg-nova-card border-nova-border text-white'}">${letters[oi]}. ${escapeHtml(sanitizeAndFormatMath(o))}</button>`).join('')}</div>${pk!==undefined?`<div class="p-3 rounded-xl bg-[#1A070D] border border-amber-500/40 text-xs text-amber-50"><strong>Penjelasan:</strong> ${escapeHtml(sanitizeAndFormatMath(q.explanation))}</div>`:''}</div>`; }).join('')}</div>`;
+        body.innerHTML = `<div class="space-y-4">${data.questions.map((q, qi) => { const pk = data.answers?.[qi]; return `<div class="p-4 rounded-2xl bg-nova-bg border border-nova-border space-y-2.5"><div class="text-sm font-bold text-white">Q${qi+1} [${escapeHtml(q.level||'C4')}]. ${escapeHtml(sanitizeAndFormatMath(q.q))}</div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${(q.options||[]).map((o,oi)=>`<button ${pk!==undefined?'disabled':`onclick="getActiveCourse().stepCache.quiz.answers[${qi}]=${oi};saveCoursesToStorage();renderCachedStep('quiz')"`} class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${pk!==undefined?(oi===q.correctIndex?'bg-emerald-500/20 border-emerald-400 text-emerald-100 font-bold':oi===pk?'bg-rose-500/20 border-rose-400':'bg-nova-card/50 border-nova-border text-slate-400'):'bg-nova-card border-nova-border text-white'}">${letters[oi]}. ${escapeHtml(sanitizeAndFormatMath(o))}</button>`).join('')}</div>${pk!==undefined?`<div class="p-3 rounded-xl bg-[#1A070D] border border-amber-500/40 text-xs text-amber-50"><strong>Explanation:</strong> ${escapeHtml(sanitizeAndFormatMath(q.explanation))}</div>`:''}</div>`; }).join('')}</div>`;
         renderMathInElementSafe(body); return;
       }
       if (stepId === 'examtips' && data) {
@@ -1143,10 +1170,11 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       }
       if (stepId === 'oral' && data?.questions?.length) {
         const idx = Math.min(data.idx || 0, data.questions.length - 1); const item = data.questions[idx]; const savedFb = data.feedbacks?.[idx];
+        const autoLang = detectNotesLanguage(c).speechLang;
         body.innerHTML = `<div class="max-w-2xl mx-auto space-y-5">
           <div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-[#2B0C17] border border-amber-500/40 px-4 py-3 text-xs font-mono">
-            <span class="text-amber-300 font-bold">SOALAN VIVA ${idx + 1} / ${data.questions.length} • ARAS ${escapeHtml(item.level || 'C4')}</span>
-            <select id="oral-voice-lang" class="bg-nova-bg border border-nova-border rounded-lg px-2 py-1 text-[11px] text-amber-200 font-bold"><option value="ms-MY">Bahasa Melayu (ms-MY)</option><option value="en-US">English (en-US)</option></select>
+            <span class="text-amber-300 font-bold">VIVA ${idx + 1} / ${data.questions.length} • ${escapeHtml(item.level || 'C4')}</span>
+            <select id="oral-voice-lang" class="bg-nova-bg border border-nova-border rounded-lg px-2 py-1 text-[11px] text-amber-200 font-bold"><option value="en-US" ${autoLang==='en-US'?'selected':''}>English (en-US)</option><option value="ms-MY" ${autoLang==='ms-MY'?'selected':''}>Bahasa Melayu (ms-MY)</option></select>
           </div>
           <div class="p-6 rounded-3xl bg-nova-card border border-amber-500/40 text-center space-y-4">
             <div class="tutor-orb w-16 h-16 rounded-full mx-auto flex items-center justify-center text-2xl">🗣️</div>
@@ -1157,10 +1185,10 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
             </div>
             <div id="oral-mic-status" class="text-[11px] font-mono text-slate-300">Tekan butang mikrofon untuk menjawab secara lisan.</div>
           </div>
-          <textarea id="oral-answer-input" rows="4" placeholder="Transkripsi jawapan suara anda akan muncul di sini (atau anda boleh sunting/taip)..." class="w-full bg-nova-bg border border-nova-border rounded-2xl p-4 text-sm text-white focus:outline-none focus:border-amber-400">${savedFb ? escapeHtml(savedFb.ans) : ''}</textarea>
+          <textarea id="oral-answer-input" rows="4" placeholder="Transkripsi jawapan suara anda akan muncul di sini..." class="w-full bg-nova-bg border border-nova-border rounded-2xl p-4 text-sm text-white focus:outline-none focus:border-amber-400">${savedFb ? escapeHtml(savedFb.ans) : ''}</textarea>
           <div class="flex flex-wrap items-center justify-between gap-2">
             <button onclick="navigateOralQuestion(-1)" class="px-4 py-2 rounded-xl bg-nova-card border border-nova-border text-xs font-bold text-amber-200">← Sebelum</button>
-            <button id="btn-grade-oral" onclick="gradeOralAnswerV37()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg">✅ Nilai &amp; Beri Feedback (AI)</button>
+            <button id="btn-grade-oral" onclick="gradeOralAnswerV38()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg">✅ Nilai &amp; Beri Feedback (AI)</button>
             <button onclick="navigateOralQuestion(1)" class="px-4 py-2 rounded-xl bg-nova-card border border-nova-border text-xs font-bold text-amber-200">Seterusnya →</button>
           </div>
           <div id="oral-feedback-box" class="${savedFb ? '' : 'hidden'} p-5 rounded-2xl bg-[#1A070D] border border-amber-500/40 text-sm text-amber-50 prose-nova">${savedFb ? renderMarkdownSafe(savedFb.evalMd) : ''}</div>
@@ -1171,8 +1199,8 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
       renderMathInElementSafe(body);
     }
 
-    // TUTOR & PODCAST PRO (SEMUA BAB + FORMULA KATEX BERSIH + TTS CLEANER)
-    function clearTutorChat() { document.getElementById('tutor-messages').innerHTML = `<div class="bg-nova-card border border-nova-border rounded-2xl px-4 py-3 text-sm text-slate-100">Hai! Saya <strong>Tutor IlmuNova v3.7 (Podcast Pro &amp; KaTeX)</strong>. Tanya apa sahaja formula Matematik, Fizik, Kejuruteraan, Elektrik, Elektronik, Medic, Statistik atau SPSS.</div>`; }
+    // TUTOR & PODCAST PRO (STRICT LANGUAGE SYNC + ALL CHAPTERS + CLEAN KATEX)
+    function clearTutorChat() { document.getElementById('tutor-messages').innerHTML = `<div class="bg-nova-card border border-nova-border rounded-2xl px-4 py-3 text-sm text-slate-100">Hai! Saya <strong>Tutor IlmuNova v3.8 (Strict Language Sync)</strong>. Bahasa jawapan dikunci 100% mengikut bahasa asal nota anda.</div>`; }
     async function sendTutorMessage() {
       const input = document.getElementById('tutor-input'); const text = input.value.trim(); if (!text) return;
       const box = document.getElementById('tutor-messages');
@@ -1190,15 +1218,15 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     function setPodcastProgress(pct, label) { const wrap = document.getElementById('podcast-progress-wrap'); wrap.classList.remove('hidden'); document.getElementById('podcast-progress-pct').textContent = `${pct}%`; document.getElementById('podcast-progress-fill').style.width = `${pct}%`; document.getElementById('podcast-progress-status').textContent = label; }
     function cleanScriptForTTS(raw) {
       return String(raw || '')
-        .replace(/\$\$[\s\S]*?\$\$/g, ' (rujuk formula pada skrin) ')
+        .replace(/\$\$[\s\S]*?\$\$/g, ' (refer to formula on screen) ')
         .replace(/\$([^$\n]+)\$/g, '$1')
-        .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, '$1 per $2')
-        .replace(/\\sqrt\{([^}]+)\}/g, 'punca kuasa dua $1')
+        .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, '$1 over $2')
+        .replace(/\\sqrt\{([^}]+)\}/g, 'square root of $1')
         .replace(/\\(bar|hat|vec)\{([^}]+)\}/g, '$2')
-        .replace(/\\(times|cdot)/g, ' darab ')
-        .replace(/\\pm/g, ' tambah atau tolak ')
-        .replace(/\\sum/g, ' hasil tambah ')
-        .replace(/\\chi\^2/g, 'kai kuasa dua')
+        .replace(/\\(times|cdot)/g, ' times ')
+        .replace(/\\pm/g, ' plus or minus ')
+        .replace(/\\sum/g, ' sum of ')
+        .replace(/\\chi\^2/g, 'chi squared')
         .replace(/\\([a-zA-Z]+)/g, '$1')
         .replace(/[{}^_`$\\]/g, ' ')
         .replace(/\s{2,}/g, ' ')
@@ -1217,24 +1245,25 @@ $$s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}, \\qquad t = \\fr
     }
     function base64ToArrayBuffer(b64) { const bin = atob(b64); const bytes = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i); return bytes.buffer; }
     function pcm16ToWavBlob(int16Arr, sampleRate = 24000) { const buffer = new ArrayBuffer(44 + int16Arr.length * 2); const view = new DataView(buffer); const w = (o, s) => { for (let i = 0; i < s.length; i++) view.setUint8(o + i, s.charCodeAt(i)); }; w(0, 'RIFF'); view.setUint32(4, 36 + int16Arr.length * 2, true); w(8, 'WAVE'); w(12, 'fmt '); view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true); view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true); w(36, 'data'); view.setUint32(40, int16Arr.length * 2, true); for (let i = 0, offset = 44; i < int16Arr.length; i++, offset += 2) view.setInt16(offset, int16Arr[i], true); return new Blob([view], { type: 'audio/wav' }); }
-    async function callGeminiMultiSpeakerTTS(scriptText) {
+    async function callGeminiMultiSpeakerTTS(scriptText, lang) {
       const ttsReady = cleanScriptForTTS(scriptText);
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(aiConfig.apiKey || '')}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ parts: [{ text: `Read naturally as a warm, engaging podcast discussion between Aina (female) and Hakim (male):\n\n${ttsReady}` }] }], generationConfig: { responseModalities: ['AUDIO'], speechConfig: { multiSpeakerVoiceConfig: { speakerVoiceConfigs: [{ speaker: 'Aina', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Aoede' } } }, { speaker: 'Hakim', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Puck' } } }] } } }, model: 'gemini-2.5-flash-preview-tts' }) });
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(aiConfig.apiKey || '')}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ parts: [{ text: `Read naturally in ${lang.label} as a warm, engaging podcast discussion between Aina (female) and Hakim (male):\n\n${ttsReady}` }] }], generationConfig: { responseModalities: ['AUDIO'], speechConfig: { multiSpeakerVoiceConfig: { speakerVoiceConfigs: [{ speaker: 'Aina', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Aoede' } } }, { speaker: 'Hakim', voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Puck' } } }] } } }, model: 'gemini-2.5-flash-preview-tts' }) });
       if (!res.ok) throw new Error(`TTS HTTP ${res.status}`); const json = await res.json(); const part = json?.candidates?.[0]?.content?.parts?.[0]; if (!part?.inlineData?.data) throw new Error('Tiada data audio.'); const rateMatch = (part.inlineData.mimeType || '').match(/rate=(\d+)/); return pcm16ToWavBlob(new Int16Array(base64ToArrayBuffer(part.inlineData.data)), rateMatch ? parseInt(rateMatch[1], 10) : 24000);
     }
     async function generatePodcastEpisode() {
-      const c = getActiveCourse(); const btn = document.getElementById('btn-gen-podcast'); const out = document.getElementById('podcast-script-content'); const playerBox = document.getElementById('podcast-player-box'); const audioEl = document.getElementById('podcast-audio-el'); const fallbackCtrl = document.getElementById('podcast-fallback-controls'); const dl = document.getElementById('podcast-download-link');
+      const c = getActiveCourse(); const lang = detectNotesLanguage(c);
+      const btn = document.getElementById('btn-gen-podcast'); const out = document.getElementById('podcast-script-content'); const playerBox = document.getElementById('podcast-player-box'); const audioEl = document.getElementById('podcast-audio-el'); const fallbackCtrl = document.getElementById('podcast-fallback-controls'); const dl = document.getElementById('podcast-download-link');
       const chapterCount = Math.max(1, (c?.mdSources || []).length);
       const targetLines = Math.max(16, Math.min(36, chapterCount * 5));
       const chapterList = (c?.mdSources || []).map((s, i) => `Chapter ${i + 1}: ${s.heading || s.fileName}`).join(', ') || (c?.subjectTitle || 'All Topics');
-      btn.disabled = true; setPodcastProgress(20, `Menulis skrip mendalam meliputi ${chapterCount} bab (${targetLines} baris)...`);
+      btn.disabled = true; setPodcastProgress(20, `Writing script in ${lang.label} (${chapterCount} chapters, ~${targetLines} lines)...`);
       try {
-        const script = await callGemini([{ text: `Write a deeply meaningful, natural podcast discussion between Aina (female) and Hakim (male) in the EXACT SAME language as the course notes.
+        const script = await callGemini([{ text: `Write a deeply meaningful, natural podcast discussion between Aina (female) and Hakim (male) STRICTLY IN ${lang.label}.
 CRITICAL REQUIREMENTS:
-1. You MUST cover EVERY SINGLE CHAPTER (${chapterCount} chapters: ${chapterList}) in sequence — dedicate at least 4–6 rich lines of dialogue to EACH chapter so students truly understand the core concepts, applications, and formulas.
-2. Target total length: ~${targetLines} lines of dialogue (DO NOT stop at 8 lines!).
-3. For ALL formulas, use clean KaTeX LaTeX syntax wrapped in single dollar signs $...$ (NEVER output $$$$ or broken delimiters).
-4. Keep the tone warm, natural, conversational, and academically accurate.
+1. Language lock: 100% ${lang.label} ONLY. Do NOT translate to any other language.
+2. Cover EVERY SINGLE CHAPTER (${chapterCount} chapters: ${chapterList}) in sequence — dedicate at least 4–6 rich lines of dialogue to EACH chapter.
+3. Target total length: ~${targetLines} lines of dialogue.
+4. For ALL formulas, use clean KaTeX LaTeX syntax wrapped in single dollar signs $...$ (NEVER output $$$$).
 5. Format strictly line by line:
 Aina: ...
 Hakim: ...
@@ -1243,16 +1272,24 @@ ${getMaterialContext()}` }]);
         const sanitizedScript = sanitizeAndFormatMath(script);
         if (c) { c.podcastRawText = sanitizedScript; saveCoursesToStorage(); }
         renderPodcastScriptWithMath(sanitizedScript, out);
-        setPodcastProgress(60, 'Menjana audio suara natural...'); playerBox.classList.remove('hidden');
-        try { const wavBlob = await callGeminiMultiSpeakerTTS(sanitizedScript); const url = URL.createObjectURL(wavBlob); audioEl.src = url; audioEl.classList.remove('hidden'); fallbackCtrl.classList.add('hidden'); dl.href = url; dl.classList.remove('hidden'); setPodcastProgress(100, 'Selesai! Audio meliputi semua bab.'); }
-        catch (_) { audioEl.classList.add('hidden'); fallbackCtrl.classList.remove('hidden'); setPodcastProgress(100, 'Skrip lengkap semua bab siap! Guna Suara Pelayar.'); }
+        setPodcastProgress(60, `Generating natural audio (${lang.label})...`); playerBox.classList.remove('hidden');
+        try { const wavBlob = await callGeminiMultiSpeakerTTS(sanitizedScript, lang); const url = URL.createObjectURL(wavBlob); audioEl.src = url; audioEl.classList.remove('hidden'); fallbackCtrl.classList.add('hidden'); dl.href = url; dl.classList.remove('hidden'); setPodcastProgress(100, `Done! Audio in ${lang.label}.`); }
+        catch (_) { audioEl.classList.add('hidden'); fallbackCtrl.classList.remove('hidden'); setPodcastProgress(100, `Script ready in ${lang.label}! Use Browser Speech.`); }
         markStepDone('podcast');
       } catch (e) { showToast(e.message, 'error'); } finally { btn.disabled = false; }
     }
     function playPodcastBrowserSpeech() {
-      const raw = getActiveCourse()?.podcastRawText; if (!raw || !('speechSynthesis' in window)) return; window.speechSynthesis.cancel();
+      const c = getActiveCourse(); const raw = c?.podcastRawText; if (!raw || !('speechSynthesis' in window)) return;
+      const lang = detectNotesLanguage(c);
+      window.speechSynthesis.cancel();
       const voices = window.speechSynthesis.getVoices() || [];
-      cleanScriptForTTS(raw).split(/\r?\n/).filter(Boolean).forEach(line => { const isAina = /^Aina:/i.test(line); const u = new SpeechSynthesisUtterance(line.replace(/^(Aina|Hakim):\s*/i, '')); u.lang = 'ms-MY'; u.pitch = isAina ? 1.15 : 0.85; u.rate = isAina ? 0.96 : 0.92; if (voices.length > 1) u.voice = isAina ? voices[0] : voices[1]; window.speechSynthesis.speak(u); });
+      cleanScriptForTTS(raw).split(/\r?\n/).filter(Boolean).forEach(line => {
+        const isAina = /^Aina:/i.test(line);
+        const u = new SpeechSynthesisUtterance(line.replace(/^(Aina|Hakim):\s*/i, ''));
+        u.lang = lang.speechLang; u.pitch = isAina ? 1.15 : 0.85; u.rate = isAina ? 0.96 : 0.92;
+        if (voices.length > 1) u.voice = isAina ? voices[0] : voices[1];
+        window.speechSynthesis.speak(u);
+      });
     }
 
     window.addEventListener('DOMContentLoaded', () => { loadAiEngineSettings(); loadCoursesFromStorage(); document.getElementById('prog-xp').textContent = state.xp; syncUIFromActiveCourse(); clearTutorChat(); switchMainView('examprep'); });
